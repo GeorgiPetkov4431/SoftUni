@@ -2,9 +2,11 @@
 using CinemaApp.Data.Models;
 using CinemaApp.Services.Common.Utilities;
 using CinemaApp.Services.Core.Contracts;
+using CinemaApp.Services.Core.Data.Movie.Enums;
 using CinemaApp.Services.Core.Data.Movie.Request;
 using CinemaApp.Services.Core.Data.Movie.Response;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging;
 
 namespace CinemaApp.Services.Core
 {
@@ -14,11 +16,15 @@ namespace CinemaApp.Services.Core
 
         private readonly BasicModelValidator _modelValidator;
 
-        public MovieService(CinemaAppDbContext dbContext)
+        private readonly ILogger<MovieService> _logger;
+
+        public MovieService(CinemaAppDbContext dbContext, ILogger<MovieService> logger)
         {
             this._dbContext = dbContext;
 
             this._modelValidator = new BasicModelValidator();
+
+            this._logger = logger;
         }
 
         public async Task<IEnumerable<GetAllMoviesResponseModel>> GetAllMoviesAsync()
@@ -27,6 +33,7 @@ namespace CinemaApp.Services.Core
             IEnumerable<GetAllMoviesResponseModel> moviesResponseData = await this._dbContext.Movies
                 .OrderBy(m => m.Title)
                 .ThenBy(m => m.Id)
+                .Where(m => m.IsDeleted == false)
                 .Select(m => new GetAllMoviesResponseModel()
                 {
                     Id = m.Id,
@@ -48,7 +55,7 @@ namespace CinemaApp.Services.Core
 
             if (!isInputDataValid)
             {
-                response.Status = false;
+                response.Status = MovieServiceResponseStatus.InvalidRequest;
                 response.ErrorMessages = this._modelValidator.ValidationResults.Select(vr => vr.ErrorMessage);
             }
             else
@@ -68,15 +75,191 @@ namespace CinemaApp.Services.Core
                 {
                     await this._dbContext.Movies.AddAsync(movie);
                     await this._dbContext.SaveChangesAsync();
-                    response.Status = true;
+
+                    response.Status = MovieServiceResponseStatus.Success;
                 }
                 catch (DbUpdateException ex)
                 {
                     /* TODO: Log the exception details for further analysis and debugging. */
 
-                    response.Status = false;
+                    response.Status = MovieServiceResponseStatus.GeneralError;
                     response.ErrorMessages = new List<string?>() { ex.Message };
                 }
+            }
+
+            return response;
+        }
+
+        public async Task<MovieBasicDataResponseModel?> GetMovieBasicDataByIdAsync(Guid id)
+        {
+            MovieBasicDataResponseModel? responseData = null;
+            Movie? movie = await this._dbContext.Movies
+                .FindAsync(id);
+
+            if (movie != null)
+            {
+                responseData = new MovieBasicDataResponseModel()
+                {
+                    Id = movie.Id,
+                    Title = movie.Title,
+                    Genre = movie.Genre,
+                    ImageUrl = movie.ImageUrl
+                };
+            }
+
+            return responseData;
+        }
+
+        public async Task<MovieExtendedDataResponseModel?> GetMovieExtendedDataByIdAsync(Guid id)
+        {
+            MovieExtendedDataResponseModel? responseData = null;
+            Movie? movie = await this._dbContext.Movies
+                .FindAsync(id);
+
+            if (movie != null)
+            {
+                responseData = new MovieExtendedDataResponseModel()
+                {
+                    Id = movie.Id,
+                    Title = movie.Title,
+                    Genre = movie.Genre,
+                    Director = movie.Director,
+                    ReleaseDate = movie.ReleaseDate,
+                    Duration = movie.Duration,
+                    Description = movie.Description,
+                    ImageUrl = movie.ImageUrl
+                };
+            }
+
+            return responseData;
+        }
+
+        public async Task<MovieServiceStatusResponseModel> EditMovieAsync(Guid id, EditMovieRequestData requestData)
+        {
+            MovieServiceStatusResponseModel response = new MovieServiceStatusResponseModel()
+            {
+                Status = MovieServiceResponseStatus.GeneralError,
+                ErrorMessages = new List<string?>()
+            };
+
+            Movie? movie = this._dbContext.Movies
+                .FirstOrDefault(m => m.Id == id);
+
+            if (movie == null)
+            {
+                response.Status = MovieServiceResponseStatus.NotFound;
+            }
+
+            bool isRequestDataValid = this._modelValidator.IsValid(requestData);
+            if (!isRequestDataValid)
+            {
+                response.Status = MovieServiceResponseStatus.InvalidRequest;
+                response.ErrorMessages = this._modelValidator.ValidationResults.Select(vr => vr.ErrorMessage);
+            }
+
+            try
+            {
+                if (movie != null)
+                {
+                    movie.Title = requestData.Title;
+                    movie.Description = requestData.Description;
+                    movie.ImageUrl = requestData.ImageUrl;
+                    movie.Director = requestData.Director;
+                    movie.Genre = requestData.Genre;
+                    movie.ReleaseDate = requestData.ReleaseDate;
+                    movie.Duration = requestData.Duration;
+
+                    await this._dbContext.SaveChangesAsync();
+ 
+                    response.Status = MovieServiceResponseStatus.Success;
+                }
+            }
+            catch (DbUpdateException ex)
+            {
+                response.Status = MovieServiceResponseStatus.GeneralError;
+                response.ErrorMessages = new List<string?>() { ex.Message };
+            }
+
+            return response;
+        }
+
+        public async Task<MovieServiceStatusResponseModel> SoftDeleteMovieAsync(Guid id)
+        {
+            MovieServiceStatusResponseModel response = new MovieServiceStatusResponseModel()
+            {
+                Status = MovieServiceResponseStatus.GeneralError,
+                ErrorMessages = new List<string?>()
+            };
+
+            Movie? movie = await this._dbContext.Movies
+                .FindAsync(id);
+
+            if (movie == null)
+            {
+                response.Status = MovieServiceResponseStatus.NotFound;
+
+                return response;
+            }
+
+            if (movie.IsDeleted)
+            {
+                this._logger.LogWarning($"Soft delete was performed for already-deleted entity! Entity ID: {id}");
+                response.Status = MovieServiceResponseStatus.Success;
+            }
+            else
+            {
+                try
+                {
+                    movie.IsDeleted = true;
+
+                    await this._dbContext.SaveChangesAsync();
+
+                    response.Status = MovieServiceResponseStatus.Success;
+                }
+                catch (Exception ex)
+                {
+                    response.Status = MovieServiceResponseStatus.GeneralError;
+                    response.ErrorMessages = new List<string?>() { ex.Message };
+                }
+            }
+
+            return response;
+        }
+
+        public async Task<MovieServiceStatusResponseModel> HardDeleteMovieAsync(Guid id)
+        {
+            MovieServiceStatusResponseModel response = new MovieServiceStatusResponseModel()
+            {
+                Status = MovieServiceResponseStatus.GeneralError,
+                ErrorMessages = new List<string?>()
+            };
+
+            Movie? movie = await this._dbContext.Movies
+                .FindAsync(id);
+
+            if (movie == null)
+            {
+                response.Status = MovieServiceResponseStatus.NotFound;
+
+                return response;
+            }
+
+            if (movie.IsDeleted)
+            {
+                this._logger.LogWarning($"Hard delete was performed for soft-deleted entity! Entity ID: {id}");
+            }
+
+            try
+            {
+                this._dbContext.Movies.Remove(movie);
+                await this._dbContext.SaveChangesAsync();
+
+                response.Status = MovieServiceResponseStatus.Success;
+            }
+            catch (Exception ex)
+            {
+                response.Status = MovieServiceResponseStatus.GeneralError;
+                response.ErrorMessages = new List<string?>() { ex.Message };
             }
 
             return response;

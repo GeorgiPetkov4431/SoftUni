@@ -1,4 +1,5 @@
 ﻿using CinemaApp.Services.Core.Contracts;
+using CinemaApp.Services.Core.Data.Movie.Enums;
 using CinemaApp.Services.Core.Data.Movie.Request;
 using CinemaApp.Services.Core.Data.Movie.Response;
 using CinemaApp.Web.ViewModels.Movie;
@@ -79,10 +80,179 @@ namespace CinemaApp.Web.Controllers
             MovieServiceStatusResponseModel opStatusResponse = await this._movieService
                 .CreateMovieAsync(createMovieRequestData);
 
-            if (!opStatusResponse.Status)
+            if (opStatusResponse.Status == MovieServiceResponseStatus.GeneralError)
             {
                 ModelState.AddModelError(string.Empty, GeneralErrorMessage);
                 return View(input);
+            }
+
+            return RedirectToAction(nameof(Index));
+        }
+
+        [AllowAnonymous]
+        [HttpGet]
+        public async Task<IActionResult> Details([FromRoute] Guid? id)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            MovieExtendedDataResponseModel? movieExtendedData = await this._movieService
+                .GetMovieExtendedDataByIdAsync(id.Value);
+
+            if (movieExtendedData == null)
+            {
+                return NotFound();
+            }
+
+            MovieDetailsViewModel movieDetailsViewModel = new MovieDetailsViewModel()
+            {
+                Id = movieExtendedData.Id.ToString(),
+                Title = movieExtendedData.Title,
+                Genre = movieExtendedData.Genre,
+                ReleaseDate = movieExtendedData.ReleaseDate.ToString(MovieReleaseDateFormat),
+                ImageUrl = movieExtendedData.ImageUrl ?? DefaultImageUrl,
+                Description = movieExtendedData.Description,
+                Director = movieExtendedData.Director,
+                Duration = movieExtendedData.Duration
+            };
+
+            return View(movieDetailsViewModel);
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Edit([FromRoute] Guid? id)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            MovieExtendedDataResponseModel? movieExtendedDataResponse = await this._movieService
+                .GetMovieExtendedDataByIdAsync(id.Value);
+
+            if (movieExtendedDataResponse == null)
+            {
+                return NotFound();
+            }
+
+            MovieFormInputModel movieFormModel = new MovieFormInputModel
+            {
+                Title = movieExtendedDataResponse.Title,
+                Genre = movieExtendedDataResponse.Genre,
+                Director = movieExtendedDataResponse.Director,
+                Description = movieExtendedDataResponse.Description,
+                Duration = movieExtendedDataResponse.Duration,
+                ReleaseDate = movieExtendedDataResponse.ReleaseDate.ToString(MovieReleaseDateFormat),
+                ImageUrl = movieExtendedDataResponse.ImageUrl
+            };
+
+            return View(movieFormModel);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Edit([FromRoute] Guid? id, [FromForm] MovieFormInputModel input)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            if (!ModelState.IsValid)
+            {
+                return View(input);
+            }
+
+            bool isReleaseDateValid = DateTime.TryParseExact(input.ReleaseDate,
+                MovieReleaseDateFormat, CultureInfo.InvariantCulture, DateTimeStyles.None, out DateTime releaseDate);
+
+            if (!isReleaseDateValid)
+            {
+                ModelState.AddModelError(nameof(MovieFormInputModel.ReleaseDate), ReleaseDateFormatMessage);
+                return View(input);
+            }
+
+            EditMovieRequestData editMovieRequestData = new EditMovieRequestData
+            {
+                Id = id.Value,
+                Title = input.Title,
+                Genre = input.Genre,
+                ReleaseDate = releaseDate,
+                Duration = input.Duration,
+                Director = input.Director,
+                Description = input.Description,
+                ImageUrl = input.ImageUrl
+            };
+
+            MovieServiceStatusResponseModel responseData = await this._movieService
+                .EditMovieAsync(id.Value, editMovieRequestData);
+
+            if (responseData.Status == MovieServiceResponseStatus.InvalidRequest)
+            {
+                return BadRequest();
+            }
+
+            if (responseData.Status == MovieServiceResponseStatus.NotFound)
+            {
+                return NotFound();
+            }
+
+            if (responseData.Status == MovieServiceResponseStatus.GeneralError)
+            {
+                ModelState.AddModelError(string.Empty, GeneralErrorMessage);
+                return View(input);
+            }
+
+            return RedirectToAction(nameof(Details), new { id = id.Value.ToString() });
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Delete([FromRoute] Guid? id)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            MovieBasicDataResponseModel? movieBasicData = await this._movieService
+                .GetMovieBasicDataByIdAsync(id.Value);
+
+            if (movieBasicData == null)
+            {
+                return NotFound();
+            }
+
+            MovieDeleteViewModel movieDeleteViewModel = new MovieDeleteViewModel
+            {
+                Id = movieBasicData.Id.ToString(),
+                Title = movieBasicData.Title,
+                ImageUrl = movieBasicData.ImageUrl ?? DefaultImageUrl
+            };
+
+            return View(movieDeleteViewModel);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Delete([FromRoute] Guid? id, [FromForm] MovieDeleteViewModel model)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            MovieServiceStatusResponseModel deleteStatus = await this._movieService
+                .SoftDeleteMovieAsync(id.Value);
+
+            if (deleteStatus.Status == MovieServiceResponseStatus.NotFound)
+            {
+                return NotFound();
+            }
+
+            if (deleteStatus.Status == MovieServiceResponseStatus.GeneralError)
+            {
+                ModelState.AddModelError(string.Empty, GeneralErrorMessage);
+                return View(model);
             }
 
             return RedirectToAction(nameof(Index));
