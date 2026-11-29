@@ -29,7 +29,9 @@ namespace CinemaApp.Web
             })
                 .AddEntityFrameworkStores<CinemaAppDbContext>();
 
+            /* TODO: Implement Automatic Service Discovery with Reflection */
             builder.Services.AddScoped<IMovieService, MovieService>();
+            builder.Services.AddScoped<IWatchlistService, WatchlistService>();
 
             builder.Services.AddControllersWithViews();
 

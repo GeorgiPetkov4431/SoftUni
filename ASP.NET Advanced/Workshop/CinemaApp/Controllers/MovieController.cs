@@ -16,10 +16,12 @@ namespace CinemaApp.Web.Controllers
     public class MovieController : BaseController
     {
         private readonly IMovieService _movieService;
+        private readonly IWatchlistService _watchlistService;
 
-        public MovieController(IMovieService movieService)
+        public MovieController(IMovieService movieService, IWatchlistService watchlistService)
         {
             this._movieService = movieService;
+            this._watchlistService = watchlistService;
         }
 
         [AllowAnonymous]
@@ -38,7 +40,17 @@ namespace CinemaApp.Web.Controllers
                     Director = m.Director,
                     ReleaseDate = m.ReleaseDate.ToString(MovieReleaseDateFormat, CultureInfo.InvariantCulture),
                     ImageUrl = m.ImageUrl ?? DefaultImageUrl
-                });
+                })
+                .ToArray();
+
+            if (IsUserAuthenticated())
+            {
+                foreach (AllMoviesIndexViewModel movie in allMoviesViewModel)
+                {
+                    movie.IsInUserWatchlist = await this._watchlistService
+                        .IsMovieInUserWatchlistAsync(GetUserId()!, Guid.Parse(movie.Id));
+                }
+            }
 
             return View(allMoviesViewModel);
         }
