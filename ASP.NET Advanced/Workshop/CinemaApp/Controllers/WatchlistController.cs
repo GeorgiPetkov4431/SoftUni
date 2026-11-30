@@ -65,5 +65,35 @@ namespace CinemaApp.Web.Controllers
 
             return RedirectToAction(nameof(Index));
         }
+
+        [HttpPost]
+        public async Task<IActionResult> Remove([FromForm] Guid? id, [FromQuery] string? returnUrl)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            string userId = GetUserId()!;
+            WatchlistServiceStatusResponseModel responseData = await this._watchlistService
+                .RemoveMovieFromWatchlistAsync(userId, id.Value);
+
+            if (responseData.Status == WatchlistServiceResponseStatus.InvalidReference)
+            {
+                return NotFound();
+            }
+
+            if (responseData.Status == WatchlistServiceResponseStatus.GeneralError)
+            {
+                /* TODO: Add JS notification about the error */
+            }
+
+            if (returnUrl != null)
+            {
+                return LocalRedirect(returnUrl);
+            }
+
+            return RedirectToAction(nameof(Index));
+        }
     }
 }

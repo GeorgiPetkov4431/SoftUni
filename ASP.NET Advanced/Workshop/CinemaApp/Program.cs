@@ -2,8 +2,12 @@ using Microsoft.EntityFrameworkCore;
 namespace CinemaApp.Web
 {
     using CinemaApp.Data;
+    using CinemaApp.Data.Repository;
+    using CinemaApp.Data.Repository.Contracts;
     using CinemaApp.Services.Core;
     using CinemaApp.Services.Core.Contracts;
+    using CinemaApp.Web.Infrastructure.Extensions;
+    using CinemaApp.Web.Infrastructure.Filters;
     using Microsoft.AspNetCore.Identity;
     using Microsoft.EntityFrameworkCore;
     public class Program
@@ -11,8 +15,6 @@ namespace CinemaApp.Web
         public static void Main(string[] args)
         {
             WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
-
-            // Add services to the container.
             string connectionString = builder.Configuration
                 .GetConnectionString("SqlServerConnection")
                 ?? throw new InvalidOperationException("Connection string 'SqlServerConnection' not found.");
@@ -23,16 +25,23 @@ namespace CinemaApp.Web
             });
             builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
-            builder.Services.AddDefaultIdentity<IdentityUser>(options =>
-            {
-                ConfigureIdentityOptions(builder.Configuration, options);
-            })
-                .AddEntityFrameworkStores<CinemaAppDbContext>();
+            builder.Services.RegisterRepositoriesFromAssembly(typeof(CinemaAppDbContext).Assembly);
+
+            /* TODO: Automatic registering of repositories at Start-Up */
+            builder.Services.AddScoped<IMovieRepository, MovieRepository>();
+            builder.Services.AddScoped<IUserMovieRepository, UserMovieRepository>();
 
             /* TODO: Implement Automatic Service Discovery with Reflection */
             builder.Services.AddScoped<IMovieService, MovieService>();
             builder.Services.AddScoped<IWatchlistService, WatchlistService>();
 
+            builder.Services.AddScoped<PhoneRequiredActionFilter>();
+
+            builder.Services.AddDefaultIdentity<IdentityUser>(options =>
+                {
+                    ConfigureIdentityOptions(builder.Configuration, options);
+                })
+                .AddEntityFrameworkStores<CinemaAppDbContext>();
             builder.Services.AddControllersWithViews();
 
             WebApplication app = builder.Build();
@@ -54,6 +63,8 @@ namespace CinemaApp.Web
             app.UseStaticFiles();
 
             app.UseRouting();
+
+            app.UseStatusCodePagesWithReExecute("/Home/Error", "?statusCode={0}");
 
             app.UseAuthentication();
             app.UseAuthorization();

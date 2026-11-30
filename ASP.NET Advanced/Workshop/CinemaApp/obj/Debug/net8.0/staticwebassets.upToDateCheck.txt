@@ -1,4 +1,5 @@
 wwwroot\css\cinema-styles.css
+wwwroot\css\error-pages.css
 wwwroot\css\site.css
 wwwroot\css\user.css
 wwwroot\favicon.ico

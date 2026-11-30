@@ -1,0 +1,108 @@
+.error-page {
+    position: relative;
+    min-height: 65vh;
+    overflow: hidden;
+    color: #fff;
+    isolation: isolate;
+}
+
+.error-card {
+    z-index: 1;
+    width: min(100%, 620px);
+    padding: 3.5rem 2rem;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    border-radius: 1.5rem;
+    background: rgba(30, 30, 30, 0.82);
+    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(0.75rem);
+    animation: error-card-enter 0.6s ease-out both;
+}
+
+.error-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(255, 193, 7, 0.5);
+    border-radius: 50%;
+    color: #ffc107;
+    font-size: 2.25rem;
+    animation: error-icon-pulse 2.5s ease-in-out infinite;
+}
+
+.error-card__code {
+    color: #ffc107;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.35rem;
+}
+
+.error-card__request-id {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8rem;
+}
+
+.error-card__request-id code {
+    color: #ffc107;
+}
+
+.error-page__glow {
+    position: absolute;
+    z-index: -1;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 50%;
+    background: rgba(255, 193, 7, 0.08);
+    filter: blur(1rem);
+    animation: error-glow-drift 8s ease-in-out infinite alternate;
+}
+
+.error-page__glow--one {
+    top: 5%;
+    left: 8%;
+}
+
+.error-page__glow--two {
+    right: 8%;
+    bottom: 5%;
+    animation-delay: -4s;
+}
+
+@keyframes error-card-enter {
+    from {
+        opacity: 0;
+        transform: translateY(1.5rem) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes error-icon-pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.15);
+    }
+    50% {
+        box-shadow: 0 0 0 0.75rem rgba(255, 193, 7, 0);
+    }
+}
+
+@keyframes error-glow-drift {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(2rem, -1rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .error-card,
+    .error-card__icon,
+    .error-page__glow {
+        animation: none;
+    }
+}

@@ -1,5 +1,5 @@
-﻿using CinemaApp.Data;
-using CinemaApp.Data.Models;
+﻿using CinemaApp.Data.Models;
+using CinemaApp.Data.Repository.Contracts;
 using CinemaApp.Services.Common.Utilities;
 using CinemaApp.Services.Core.Contracts;
 using CinemaApp.Services.Core.Data.Movie.Enums;
@@ -12,25 +12,24 @@ namespace CinemaApp.Services.Core
 {
     public class MovieService : IMovieService
     {
-        private readonly CinemaAppDbContext _dbContext;
+        //private readonly CinemaAppDbContext _dbContext;
+        private readonly IMovieRepository _movieRepository;
 
         private readonly BasicModelValidator _modelValidator;
-
         private readonly ILogger<MovieService> _logger;
 
-        public MovieService(CinemaAppDbContext dbContext, ILogger<MovieService> logger)
+        public MovieService(IMovieRepository movieRepository, ILogger<MovieService> logger)
         {
-            this._dbContext = dbContext;
-
+            this._movieRepository = movieRepository;
             this._modelValidator = new BasicModelValidator();
-
             this._logger = logger;
         }
 
         public async Task<IEnumerable<GetAllMoviesResponseModel>> GetAllMoviesAsync()
         {
             /* TODO: Implement Mapperly for auto generation of mapping code */
-            IEnumerable<GetAllMoviesResponseModel> moviesResponseData = await this._dbContext.Movies
+            IEnumerable<GetAllMoviesResponseModel> moviesResponseData = await this._movieRepository
+                .AllAsNoTracking()
                 .OrderBy(m => m.Title)
                 .ThenBy(m => m.Id)
                 .Where(m => m.IsDeleted == false)
@@ -73,8 +72,8 @@ namespace CinemaApp.Services.Core
 
                 try
                 {
-                    await this._dbContext.Movies.AddAsync(movie);
-                    await this._dbContext.SaveChangesAsync();
+                    await this._movieRepository.AddAsync(movie);
+                    await this._movieRepository.SaveChangesAsync();
 
                     response.Status = MovieServiceResponseStatus.Success;
                 }
@@ -93,8 +92,8 @@ namespace CinemaApp.Services.Core
         public async Task<MovieBasicDataResponseModel?> GetMovieBasicDataByIdAsync(Guid id)
         {
             MovieBasicDataResponseModel? responseData = null;
-            Movie? movie = await this._dbContext.Movies
-                .FindAsync(id);
+            Movie? movie = await this._movieRepository
+                .FindByIdAsync(id);
 
             if (movie != null)
             {
@@ -113,8 +112,8 @@ namespace CinemaApp.Services.Core
         public async Task<MovieExtendedDataResponseModel?> GetMovieExtendedDataByIdAsync(Guid id)
         {
             MovieExtendedDataResponseModel? responseData = null;
-            Movie? movie = await this._dbContext.Movies
-                .FindAsync(id);
+            Movie? movie = await this._movieRepository
+                .FindByIdAsync(id);
 
             if (movie != null)
             {
@@ -142,8 +141,8 @@ namespace CinemaApp.Services.Core
                 ErrorMessages = new List<string?>()
             };
 
-            Movie? movie = this._dbContext.Movies
-                .FirstOrDefault(m => m.Id == id);
+            Movie? movie = await this._movieRepository
+                .FindByIdAsync(requestData.Id);
 
             if (movie == null)
             {
@@ -169,7 +168,8 @@ namespace CinemaApp.Services.Core
                     movie.ReleaseDate = requestData.ReleaseDate;
                     movie.Duration = requestData.Duration;
 
-                    await this._dbContext.SaveChangesAsync();
+                    this._movieRepository.Update(movie);
+                    await this._movieRepository.SaveChangesAsync();
  
                     response.Status = MovieServiceResponseStatus.Success;
                 }
@@ -191,8 +191,8 @@ namespace CinemaApp.Services.Core
                 ErrorMessages = new List<string?>()
             };
 
-            Movie? movie = await this._dbContext.Movies
-                .FindAsync(id);
+            Movie? movie = await this._movieRepository
+                .FindByIdAsync(id);
 
             if (movie == null)
             {
@@ -210,9 +210,8 @@ namespace CinemaApp.Services.Core
             {
                 try
                 {
-                    movie.IsDeleted = true;
-
-                    await this._dbContext.SaveChangesAsync();
+                    this._movieRepository.SoftDelete(movie);
+                    await this._movieRepository.SaveChangesAsync();
 
                     response.Status = MovieServiceResponseStatus.Success;
                 }
@@ -234,8 +233,8 @@ namespace CinemaApp.Services.Core
                 ErrorMessages = new List<string?>()
             };
 
-            Movie? movie = await this._dbContext.Movies
-                .FindAsync(id);
+            Movie? movie = await this._movieRepository
+                .FindByIdAsync(id);
 
             if (movie == null)
             {
@@ -251,8 +250,8 @@ namespace CinemaApp.Services.Core
 
             try
             {
-                this._dbContext.Movies.Remove(movie);
-                await this._dbContext.SaveChangesAsync();
+                this._movieRepository.Remove(movie);
+                await this._movieRepository.SaveChangesAsync();
 
                 response.Status = MovieServiceResponseStatus.Success;
             }

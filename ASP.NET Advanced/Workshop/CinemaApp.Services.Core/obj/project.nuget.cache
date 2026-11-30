@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "4vVa5+QumrA=",
+  "dgSpecHash": "l+o7ewujYzc=",
   "success": true,
   "projectFilePath": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj",
   "expectedPackageFiles": [
@@ -26,7 +26,7 @@
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.caching.memory\\8.0.1\\microsoft.extensions.caching.memory.8.0.1.nupkg.sha512",
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
-    "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.identity.core\\8.0.16\\microsoft.extensions.identity.core.8.0.16.nupkg.sha512",
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.identity.stores\\8.0.16\\microsoft.extensions.identity.stores.8.0.16.nupkg.sha512",
     "C:\\Users\\georg\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\microsoft.extensions.logging.8.0.1.nupkg.sha512",

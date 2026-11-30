@@ -9,5 +9,7 @@ namespace CinemaApp.Services.Core.Contracts
         Task<bool> IsMovieInUserWatchlistAsync(string userId, Guid movieId);
 
         Task<WatchlistServiceStatusResponseModel> AddMovieToWatchlistAsync(string userId, Guid movieId);
+
+        Task<WatchlistServiceStatusResponseModel> RemoveMovieFromWatchlistAsync(string userId, Guid movieId);
     }
 }
