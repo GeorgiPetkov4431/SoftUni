@@ -133,6 +133,38 @@ namespace CinemaApp.Web.Controllers
             return View(movieDetailsViewModel);
         }
 
+        [AllowAnonymous]
+        [HttpGet]
+        public async Task<IActionResult> DetailsPartial([FromRoute] Guid? id)
+        {
+            if (id == null)
+            {
+                return BadRequest();
+            }
+
+            MovieExtendedDataResponseModel? movieExtendedData = await this._movieService
+                .GetMovieExtendedDataByIdAsync(id.Value);
+
+            if (movieExtendedData == null)
+            {
+                return NotFound();
+            }
+
+            MovieDetailsViewModel movieDetailsViewModel = new MovieDetailsViewModel()
+            {
+                Id = movieExtendedData.Id.ToString(),
+                Title = movieExtendedData.Title,
+                Genre = movieExtendedData.Genre,
+                ReleaseDate = movieExtendedData.ReleaseDate.ToString(MovieReleaseDateFormat),
+                ImageUrl = movieExtendedData.ImageUrl ?? DefaultImageUrl,
+                Description = movieExtendedData.Description,
+                Director = movieExtendedData.Director,
+                Duration = movieExtendedData.Duration
+            };
+
+            return PartialView("_MovieDetailsPartial", movieDetailsViewModel);
+        }
+
         [HttpGet]
         public async Task<IActionResult> Edit([FromRoute] Guid? id)
         {
@@ -162,6 +194,7 @@ namespace CinemaApp.Web.Controllers
 
             return View(movieFormModel);
         }
+
 
         [HttpPost]
         public async Task<IActionResult> Edit([FromRoute] Guid? id, [FromForm] MovieFormInputModel input)

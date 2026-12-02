@@ -12,5 +12,21 @@
 
             public const string ReleaseDateColumnType = "smalldatetime";
         }
+
+        public static class Cinema
+        {
+            public const int NameMaxLength = 80;
+            public const int LocationMaxLength = 50;
+        }
+
+        public static class CinemaMovie
+        {
+            public const string ShowtimeColumnType = "smalldatetime";
+        }
+
+        public static class Ticket
+        {
+            public const string PriceColumnType = "decimal(9, 4)";
+        }
     }
 }

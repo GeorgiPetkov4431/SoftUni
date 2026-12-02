@@ -22,6 +22,113 @@ namespace CinemaApp.Data.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("CinemaApp.Data.Models.Cinema", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Location")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(80)
+                        .HasColumnType("nvarchar(80)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Cinemas");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("d8f6c4a1-8c4a-4a2d-9e1b-2e5b7c8f9011"),
+                            IsDeleted = false,
+                            Location = "Sofia",
+                            Name = "Cinema City"
+                        },
+                        new
+                        {
+                            Id = new Guid("e7a5b3c2-9d5b-4b3e-8f2c-3f6c8d9a0122"),
+                            IsDeleted = false,
+                            Location = "Plovdiv",
+                            Name = "Arena Cinema"
+                        },
+                        new
+                        {
+                            Id = new Guid("f6b4a2d3-0e6c-4c4f-9a3d-4a7d9e0b1233"),
+                            IsDeleted = false,
+                            Location = "Varna",
+                            Name = "Grand Cinema"
+                        });
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.CinemaMovie", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("AvailableTickets")
+                        .HasColumnType("int");
+
+                    b.Property<Guid>("CinemaId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("bit");
+
+                    b.Property<Guid>("MovieId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("Showtime")
+                        .HasColumnType("smalldatetime");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MovieId");
+
+                    b.HasIndex("CinemaId", "MovieId", "Showtime")
+                        .IsUnique();
+
+                    b.ToTable("Projections");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("a1b2c3d4-e5f6-4789-a012-3456789abcde"),
+                            AvailableTickets = 120,
+                            CinemaId = new Guid("d8f6c4a1-8c4a-4a2d-9e1b-2e5b7c8f9011"),
+                            IsDeleted = false,
+                            MovieId = new Guid("4571bf2f-dbb3-446c-a92a-07cb77f47ed0"),
+                            Showtime = new DateTime(2026, 1, 15, 18, 30, 0, 0, DateTimeKind.Unspecified)
+                        },
+                        new
+                        {
+                            Id = new Guid("b2c3d4e5-f6a7-4890-b123-456789abcdef"),
+                            AvailableTickets = 100,
+                            CinemaId = new Guid("e7a5b3c2-9d5b-4b3e-8f2c-3f6c8d9a0122"),
+                            IsDeleted = false,
+                            MovieId = new Guid("e673a37c-8ffc-46bf-a66d-18b8078d7c94"),
+                            Showtime = new DateTime(2026, 1, 16, 20, 0, 0, 0, DateTimeKind.Unspecified)
+                        },
+                        new
+                        {
+                            Id = new Guid("c3d4e5f6-a7b8-4901-c234-56789abcdef0"),
+                            AvailableTickets = 80,
+                            CinemaId = new Guid("f6b4a2d3-0e6c-4c4f-9a3d-4a7d9e0b1233"),
+                            IsDeleted = false,
+                            MovieId = new Guid("2f22c0dd-f7b9-46c3-a753-0d076dafb489"),
+                            Showtime = new DateTime(2026, 1, 17, 21, 15, 0, 0, DateTimeKind.Unspecified)
+                        });
+                });
+
             modelBuilder.Entity("CinemaApp.Data.Models.Movie", b =>
                 {
                     b.Property<Guid>("Id")
@@ -284,6 +391,25 @@ namespace CinemaApp.Data.Migrations
                         });
                 });
 
+            modelBuilder.Entity("CinemaApp.Data.Models.Ticket", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(9, 4)");
+
+                    b.Property<Guid>("ProjectionId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ProjectionId");
+
+                    b.ToTable("Tickets");
+                });
+
             modelBuilder.Entity("CinemaApp.Data.Models.UserMovie", b =>
                 {
                     b.Property<string>("UserId")
@@ -297,6 +423,24 @@ namespace CinemaApp.Data.Migrations
                     b.HasIndex("MovieId");
 
                     b.ToTable("UsersMovies");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.UserTicket", b =>
+                {
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<Guid>("TicketId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("Quantity")
+                        .HasColumnType("int");
+
+                    b.HasKey("UserId", "TicketId");
+
+                    b.HasIndex("TicketId");
+
+                    b.ToTable("UsersTickets");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
@@ -501,6 +645,36 @@ namespace CinemaApp.Data.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("CinemaApp.Data.Models.CinemaMovie", b =>
+                {
+                    b.HasOne("CinemaApp.Data.Models.Cinema", "Cinema")
+                        .WithMany("CinemaProjections")
+                        .HasForeignKey("CinemaId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("CinemaApp.Data.Models.Movie", "Movie")
+                        .WithMany("MovieProjections")
+                        .HasForeignKey("MovieId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Cinema");
+
+                    b.Navigation("Movie");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.Ticket", b =>
+                {
+                    b.HasOne("CinemaApp.Data.Models.CinemaMovie", "Projection")
+                        .WithMany("Tickets")
+                        .HasForeignKey("ProjectionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Projection");
+                });
+
             modelBuilder.Entity("CinemaApp.Data.Models.UserMovie", b =>
                 {
                     b.HasOne("CinemaApp.Data.Models.Movie", "Movie")
@@ -516,6 +690,25 @@ namespace CinemaApp.Data.Migrations
                         .IsRequired();
 
                     b.Navigation("Movie");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.UserTicket", b =>
+                {
+                    b.HasOne("CinemaApp.Data.Models.Ticket", "Ticket")
+                        .WithMany("TicketUsers")
+                        .HasForeignKey("TicketId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Microsoft.AspNetCore.Identity.IdentityUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Ticket");
 
                     b.Navigation("User");
                 });
@@ -569,6 +762,26 @@ namespace CinemaApp.Data.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.Cinema", b =>
+                {
+                    b.Navigation("CinemaProjections");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.CinemaMovie", b =>
+                {
+                    b.Navigation("Tickets");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.Movie", b =>
+                {
+                    b.Navigation("MovieProjections");
+                });
+
+            modelBuilder.Entity("CinemaApp.Data.Models.Ticket", b =>
+                {
+                    b.Navigation("TicketUsers");
                 });
 #pragma warning restore 612, 618
         }

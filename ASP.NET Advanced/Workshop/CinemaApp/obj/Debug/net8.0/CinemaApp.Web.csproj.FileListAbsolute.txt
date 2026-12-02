@@ -291,3 +291,7 @@ C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net
 C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
 C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
 C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll

@@ -5,6 +5,9 @@ wwwroot\css\user.css
 wwwroot\favicon.ico
 wwwroot\images\cinema-panoramic-megeve.jpg
 wwwroot\images\default-image.png
+wwwroot\js\buyTickets.js
+wwwroot\js\cinemas.js
+wwwroot\js\movies.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css
 wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
