@@ -17,10 +17,42 @@
         $("#movieId").val(movieId);
         $("#cinemaNamePlaceholder").text(cinemaName);
 
+        const projectionDateSelect = $("#projectionDate");
+        projectionDateSelect.find("option")
+            .remove()
+            .append('<option value="">Select Projection Date...</option>');
+
         const showTimesSelect = $("#showtime");
         showTimesSelect.find("option")
             .remove() // Clear existing options
             .append('<option value="">Select Showtime...</option>');
+
+        $.ajax({
+            url: `/api/ProjectionApi/GetDates?movieId=${movieId}&cinemaId=${cinemaId}`,
+            method: "GET",
+            success: function (response) {
+                const projectionDates = new Set();
+
+                for (const projectionDateDto of response) {
+                    const projectionDate = new Date(projectionDateDto.showtime);
+                    const dateValue = [
+                        projectionDate.getFullYear(),
+                        String(projectionDate.getMonth() + 1).padStart(2, "0"),
+                        String(projectionDate.getDate()).padStart(2, "0")
+                    ].join("-");
+
+                    if (!projectionDates.has(dateValue)) {
+                        projectionDates.add(dateValue);
+                        projectionDateSelect.append(new Option(
+                            projectionDate.toLocaleDateString(),
+                            dateValue));
+                    }
+                }
+            },
+            error: function () {
+                Swal.fire("Error!", "Unable to load projection dates.", "error");
+            }
+        });
 
         $.ajax({
             url: `/api/MovieApi/GetShowTimes?movieId=${movieId}&cinemaId=${cinemaId}`,

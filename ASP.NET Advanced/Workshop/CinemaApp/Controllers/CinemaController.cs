@@ -53,8 +53,8 @@ namespace CinemaApp.Web.Controllers
                 return NotFound();
             }
 
-            IEnumerable<CinemaProgramViewModel> programViewModel = responseData.Movies
-                .Select(m => new CinemaProgramViewModel()
+            IEnumerable<CinemaMovieViewModel> movies = responseData.Movies
+                .Select(m => new CinemaMovieViewModel()
                 {
                     Id = m.Id,
                     Title = m.Title,
@@ -62,6 +62,16 @@ namespace CinemaApp.Web.Controllers
                     ImageUrl = m.ImageUrl ?? DefaultImageUrl
                 })
                 .ToArray();
+            
+            string cinemaName = (await this._cinemaService
+                .GetCinemaNameByIdAsync(id.Value))!;
+
+            CinemaProgramViewModel programViewModel = new CinemaProgramViewModel()
+            {
+                CinemaId = id.Value,
+                CinemaName = cinemaName,
+                Movies = movies
+            };
 
             return View(programViewModel);
         }

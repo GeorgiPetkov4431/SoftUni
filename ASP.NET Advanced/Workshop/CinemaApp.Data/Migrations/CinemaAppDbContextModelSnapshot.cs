@@ -408,6 +408,26 @@ namespace CinemaApp.Data.Migrations
                     b.HasIndex("ProjectionId");
 
                     b.ToTable("Tickets");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("d1e2f3a4-b5c6-4789-d012-3456789abcde"),
+                            Price = 12.50m,
+                            ProjectionId = new Guid("a1b2c3d4-e5f6-4789-a012-3456789abcde")
+                        },
+                        new
+                        {
+                            Id = new Guid("e2f3a4b5-c6d7-4890-e123-456789abcdef"),
+                            Price = 14.00m,
+                            ProjectionId = new Guid("b2c3d4e5-f6a7-4890-b123-456789abcdef")
+                        },
+                        new
+                        {
+                            Id = new Guid("f3a4b5c6-d7e8-4901-f234-56789abcdef0"),
+                            Price = 15.50m,
+                            ProjectionId = new Guid("c3d4e5f6-a7b8-4901-c234-56789abcdef0")
+                        });
                 });
 
             modelBuilder.Entity("CinemaApp.Data.Models.UserMovie", b =>

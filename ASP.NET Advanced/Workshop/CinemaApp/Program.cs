@@ -2,8 +2,6 @@ using Microsoft.EntityFrameworkCore;
 namespace CinemaApp.Web
 {
     using CinemaApp.Data;
-    using CinemaApp.Data.Repository;
-    using CinemaApp.Data.Repository.Contracts;
     using CinemaApp.Services.Core;
     using CinemaApp.Services.Core.Contracts;
     using CinemaApp.Web.Infrastructure.Extensions;
@@ -32,19 +30,44 @@ namespace CinemaApp.Web
             builder.Services.AddScoped<IWatchlistService, WatchlistService>();
             builder.Services.AddScoped<ICinemaService, CinemaService>();
             builder.Services.AddScoped<ITicketService, TicketService>();
+            builder.Services.AddScoped<IProjectionService, ProjectionService>();
+
+            /* Setup of example CORS policy */
+            /* .AllowAnyOrigin() should be used only for CDN API Endpoint */
+            builder.Services.AddCors(opt =>
+            {
+                opt.AddPolicy("AllowSoftUniDomain", cfg =>
+                {
+                    cfg.WithOrigins("https://softuni.bg")
+                        .WithMethods("GET", "POST")
+                        .AllowAnyHeader();
+                });
+            });
 
             builder.Services.AddScoped<PhoneRequiredActionFilter>();
 
-            builder.Services.AddDefaultIdentity<IdentityUser>(options =>
+            //builder.Services.AddDefaultIdentity<IdentityUser>(options =>
+            //    {
+            //        ConfigureIdentityOptions(builder.Configuration, options);
+            //    })
+            //    .AddEntityFrameworkStores<CinemaAppDbContext>();
+
+            builder.Services.AddIdentity<IdentityUser, IdentityRole>(options =>
                 {
                     ConfigureIdentityOptions(builder.Configuration, options);
                 })
+                .AddRoles<IdentityRole>()
+                .AddUserManager<UserManager<IdentityUser>>()
+                .AddSignInManager<SignInManager<IdentityUser>>()
+                .AddDefaultTokenProviders()
+                .AddDefaultUI()
                 .AddEntityFrameworkStores<CinemaAppDbContext>();
 
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
             builder.Services.AddControllersWithViews();
+            builder.Services.AddRazorPages();
 
             WebApplication app = builder.Build();
 
@@ -74,10 +97,17 @@ namespace CinemaApp.Web
             app.UseAuthentication();
             app.UseAuthorization();
 
+            app.UseCors("AllowSoftUniDomain");
+
+            app.MapControllerRoute(
+                name: "areas",
+                pattern: "{area:exists}/{controller=Home}/{action=Index}/{id?}");
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");
             app.MapRazorPages();
+
+            app.UseDefaultRoles(app.Configuration);
 
             app.Run();
         }

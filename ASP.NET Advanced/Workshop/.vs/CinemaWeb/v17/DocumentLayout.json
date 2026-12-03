@@ -3,6 +3,137 @@
   "WorkspaceRootPath": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\seeding\\utilities\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\seeding\\utilities\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.gcommon\\applicationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|solutionrelative:cinemaapp.gcommon\\applicationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.gcommon\\inputvalidationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|solutionrelative:cinemaapp.gcommon\\inputvalidationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\extensions\\webapplicationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\extensions\\webapplicationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\cinemaapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\cinemaapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\cinemaapp.web.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\cinemaapp.web.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\configuration\\ticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\configuration\\ticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\cinemaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\cinemaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\api\\ticketapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\api\\ticketapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\projectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\projectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\contracts\\iprojectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\iprojectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\contracts\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\api\\watchlistapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\api\\watchlistapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\api\\projectionapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\api\\projectionapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\ticket\\request\\buyticketsrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|solutionrelative:cinemaapp.services.core.data\\ticket\\request\\buyticketsrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\shared\\_buyticketmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\shared\\_buyticketmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\wwwroot\\js\\buytickets.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\wwwroot\\js\\buytickets.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\projection\\response\\getprojectiondatesresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|solutionrelative:cinemaapp.services.core.data\\projection\\response\\getprojectiondatesresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\cinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\cinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\cinema\\program.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\cinema\\program.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\cinemacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\cinemacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\cinema\\cinemaprogramviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\cinema\\cinemaprogramviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\contracts\\icinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\icinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\cinemamovie\\cinemamovieviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\cinemamovie\\cinemamovieviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\cinema\\cinemaindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\cinema\\cinemaindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\userticket\\userticketindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\userticket\\userticketindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\shared\\_moviedetailsmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\shared\\_moviedetailsmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -23,32 +154,8 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.gcommon\\applicationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|solutionrelative:cinemaapp.gcommon\\applicationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\contracts\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\iticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\ticket\\response\\getuserallticketsresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|solutionrelative:cinemaapp.services.core.data\\ticket\\response\\getuserallticketsresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\userticket\\userticketindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\userticket\\userticketindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\cinemaapp.services.core.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -67,24 +174,12 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\watchlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\api\\watchlistapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\api\\watchlistapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\migrations\\20261201210438_addcinemamoviemappingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\migrations\\20261201210438_addcinemamoviemappingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\wwwroot\\css\\error-pages.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\wwwroot\\css\\error-pages.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\cinema\\program.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\cinema\\program.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\shared\\_moviedetailsmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\shared\\_moviedetailsmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\cinema\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -99,20 +194,8 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\controllers\\cinemacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\controllers\\cinemacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\cinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\cinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\cinema\\response\\cinemamovieresponsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|solutionrelative:cinemaapp.services.core.data\\cinema\\response\\cinemamovieresponsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core\\contracts\\icinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\icinemaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\cinema\\response\\cinemaprogramresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -123,24 +206,8 @@
       "RelativeMoniker": "D:0:0:{9D43F673-5AC2-8B0E-BD2C-5A1B4BE66A47}|CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj|solutionrelative:cinemaapp.services.core\\contracts\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\cinemamovie\\cinemaprogramviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\cinemamovie\\cinemaprogramviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\wwwroot\\js\\buytickets.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\wwwroot\\js\\buytickets.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\wwwroot\\js\\cinemas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\wwwroot\\js\\cinemas.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\shared\\_buyticketmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\shared\\_buyticketmodal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\configuration\\cinemaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -157,10 +224,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.services.core.data\\cinema\\response\\getallcinemasresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BB12B525-0B12-4C44-B510-4629BD95FDDB}|CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj|solutionrelative:cinemaapp.services.core.data\\cinema\\response\\getallcinemasresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\cinema\\cinemaindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|solutionrelative:cinemaapp.web.viewmodels\\cinema\\cinemaindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\shared\\_cinemasearchandfilter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -181,10 +244,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\repository\\contracts\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\repository\\contracts\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201233508_AddTicketsAndUserTicketsEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CinemaApp.Data\\Migrations\\20261201233508_AddTicketsAndUserTicketsEntities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3D1A47D-9414-4ED3-8F00-0AE89D29A8F8}|CinemaApp.Data.Models\\CinemaApp.Data.Models.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data.models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -211,16 +270,8 @@
       "RelativeMoniker": "D:0:0:{E3D1A47D-9414-4ED3-8F00-0AE89D29A8F8}|CinemaApp.Data.Models\\CinemaApp.Data.Models.csproj|solutionrelative:cinemaapp.data.models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\cinemaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\cinemaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\configuration\\userticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\configuration\\userticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\configuration\\ticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\configuration\\ticketconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\repository\\contracts\\iusermovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -277,14 +328,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\filters\\phonerequiredactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\filters\\phonerequiredactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\cinemaapp.web.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\cinemaapp.web.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A71185AD-41A9-DB70-7CE8-841EA9764D40}|CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj|solutionrelative:cinemaapp.web.infrastructure\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C9D77A74-05B7-4F4F-BB89-E20CBAB4780F}|CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.web.viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -423,10 +466,6 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\movie\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.gcommon\\inputvalidationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7DD1F1DF-3F4F-432E-9BBF-1277081197F6}|CinemaApp.GCommon\\CinemaApp.GCommon.csproj|solutionrelative:cinemaapp.gcommon\\inputvalidationconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\georg\\AppData\\Local\\Temp\\{A79778CF-1B3D-4972-9668-65711A7168D5}\\{7D99D3C3-20B4-491B-B712-D76FA5474142}\\MovieFormViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -468,10 +507,6 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -488,9 +523,6 @@
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\migrations\\20261121002446_initialidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\migrations\\20261121002446_initialidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -505,6 +537,18 @@
     {
       "AbsoluteMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{17F82044-4AD7-4113-94C9-7E24C28D5F5D}|CinemaApp\\CinemaApp.Web.csproj|solutionrelative:cinemaapp\\views\\home\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\migrations\\20261202004804_seedcinemasandprojections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\migrations\\20261202004804_seedcinemasandprojections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\migrations\\20261201233508_addticketsanduserticketsentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\migrations\\20261201233508_addticketsanduserticketsentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|c:\\users\\georg\\desktop\\softuni\\asp.net advanced\\workshop\\cinemaapp.data\\migrations\\20261202173728_seedticketsforprojections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737FCBAF-0C43-442A-8766-DED1901E84B0}|CinemaApp.Data\\CinemaApp.Data.csproj|solutionrelative:cinemaapp.data\\migrations\\20261202173728_seedticketsforprojections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -514,7 +558,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -534,514 +578,384 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T02:09:53.375Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "TicketController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\TicketController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\TicketController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\TicketController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\TicketController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAmAAAAAAAAAA==",
+              "Title": "WebApplicationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\WebApplicationExtensions.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\Extensions\\WebApplicationExtensions.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\WebApplicationExtensions.cs",
+              "RelativeToolTip": "CinemaApp.Web.Infrastructure\\Extensions\\WebApplicationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:51:28.525Z",
+              "WhenOpened": "2026-12-03T00:24:02.372Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Program.cs",
               "RelativeDocumentMoniker": "CinemaApp\\Program.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Program.cs",
               "RelativeToolTip": "CinemaApp\\Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCEAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAQwG0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-20T18:13:03.042Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Seeding\\Utilities\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Seeding\\Utilities\\IdentitySeeder.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Seeding\\Utilities\\IdentitySeeder.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Seeding\\Utilities\\IdentitySeeder.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T23:46:57.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
+              "ToolTip": "C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-20T20:21:06.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InputValidationConstants.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\InputValidationConstants.cs",
+              "RelativeDocumentMoniker": "CinemaApp.GCommon\\InputValidationConstants.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\InputValidationConstants.cs",
+              "RelativeToolTip": "CinemaApp.GCommon\\InputValidationConstants.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:54:48.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ApplicationConstants.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\ApplicationConstants.cs",
               "RelativeDocumentMoniker": "CinemaApp.GCommon\\ApplicationConstants.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\ApplicationConstants.cs",
               "RelativeToolTip": "CinemaApp.GCommon\\ApplicationConstants.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T14:42:15.435Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAACMAAAAAAAAAAAAAADYAAABcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-20T16:45:59.776Z",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwHcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T01:35:17.523Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CinemaMovie.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\CinemaMovie.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data.Models\\CinemaMovie.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\CinemaMovie.cs",
-              "RelativeToolTip": "CinemaApp.Data.Models\\CinemaMovie.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T20:46:02.05Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BaseController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\BaseController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\BaseController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\BaseController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\BaseController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T15:17:23.942Z",
+              "DocumentIndex": 7,
+              "Title": "CinemaApp.Web",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\CinemaApp.Web.csproj",
+              "RelativeDocumentMoniker": "CinemaApp\\CinemaApp.Web.csproj",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\CinemaApp.Web.csproj",
+              "RelativeToolTip": "CinemaApp\\CinemaApp.Web.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-03T00:30:07.245Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "TicketService.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\TicketService.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\TicketService.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\TicketService.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core\\TicketService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAswCEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:59:15.188Z",
+              "Title": "CinemaApp.Web.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
+              "RelativeToolTip": "CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T16:53:19.719Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CinemaMovieConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCsAAABLAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T21:03:15.26Z",
+              "WhenOpened": "2026-11-30T14:46:51.634Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "TicketConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T23:21:11.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CinemaAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\CinemaAppDbContext.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\CinemaAppDbContext.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\CinemaAppDbContext.cs",
+              "RelativeToolTip": "CinemaApp.Data\\CinemaAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T00:23:17.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectionService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\ProjectionService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\ProjectionService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\ProjectionService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\ProjectionService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwC0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T16:45:10.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProjectionService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IProjectionService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\IProjectionService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IProjectionService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\IProjectionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T16:43:40.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "ITicketService.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ITicketService.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\ITicketService.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ITicketService.cs",
               "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\ITicketService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T01:56:31.054Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "GetUserAllTicketsResponseModel.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:57:14.691Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "UserTicketIndexViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
-              "RelativeToolTip": "CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:53:30.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Ticket\\Index.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Ticket\\Index.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Ticket\\Index.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Ticket\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T01:52:30.055Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "WatchlistApiController.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\WatchlistApiController.cs",
               "RelativeDocumentMoniker": "CinemaApp\\Controllers\\Api\\WatchlistApiController.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\WatchlistApiController.cs",
               "RelativeToolTip": "CinemaApp\\Controllers\\Api\\WatchlistApiController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAzwCIAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T01:36:51.921Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CinemaApp.Services.Core.Data.csproj",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
-              "RelativeToolTip": "CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-22T00:21:28.24Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "20261201210438_AddCinemaMovieMappingEntity.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\TicketService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\TicketService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\TicketService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\TicketService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAIBJwGgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T21:04:38.845Z",
+              "WhenOpened": "2026-12-02T01:59:15.188Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CinemaApp.Web.ViewModels.csproj",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
-              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
-              "RelativeToolTip": "CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-21T00:01:37.848Z",
+              "DocumentIndex": 12,
+              "Title": "TicketApiController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\TicketApiController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\Api\\TicketApiController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\TicketApiController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\Api\\TicketApiController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwB0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:08:40.793Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "error-pages.css",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\error-pages.css",
-              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\css\\error-pages.css",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\error-pages.css",
-              "RelativeToolTip": "CinemaApp\\wwwroot\\css\\error-pages.css",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAuwGwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-30T15:43:08.233Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "WatchlistController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\WatchlistController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\WatchlistController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\WatchlistController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\WatchlistController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAbAAAAAAAAAA==",
+              "Title": "ProjectionApiController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\ProjectionApiController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\Api\\ProjectionApiController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\Api\\ProjectionApiController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\Api\\ProjectionApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T13:41:36.673Z",
+              "WhenOpened": "2026-12-02T16:42:17.985Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "Program.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Program.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Cinema\\Program.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Program.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Cinema\\Program.cshtml",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAiwDkAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T00:49:59.283Z",
+              "Title": "BuyTicketsRequestModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Request\\BuyTicketsRequestModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Ticket\\Request\\BuyTicketsRequestModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Request\\BuyTicketsRequestModel.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Ticket\\Request\\BuyTicketsRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:35:36.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "20261202173728_SeedTicketsForProjections.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202173728_SeedTicketsForProjections.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261202173728_SeedTicketsForProjections.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202173728_SeedTicketsForProjections.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261202173728_SeedTicketsForProjections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:37:28.799Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "_MovieDetailsModal.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T01:10:35.782Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "movies.js",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\movies.js",
-              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\movies.js",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\movies.js",
-              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\movies.js",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAcwFwAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-02T00:56:48.599Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "MovieController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\MovieController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\MovieController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\MovieController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\MovieController.cs",
-              "ViewState": "AgIAAI4AAAAAAAAAAAAmwKQAAAA3AAAAAAAAAA==",
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCMAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T02:16:16.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "CinemaService.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaService.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\CinemaService.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaService.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core\\CinemaService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowD0AAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:21:16.963Z",
+              "WhenOpened": "2026-12-02T01:51:28.525Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Index.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Cinema\\Index.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Index.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Cinema\\Index.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAADgvxMAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T00:10:45.676Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "CinemaMovieResponseData.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:59:14.691Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ICinemaService.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:19:37.634Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "CinemaProgramResponseModel.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:58:59.031Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "CinemaController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\CinemaController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\CinemaController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\CinemaController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\CinemaController.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwDEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:09:57.996Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "IMovieService.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T14:10:54.114Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "CinemaProgramViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaProgramViewModel.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaProgramViewModel.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaProgramViewModel.cs",
-              "RelativeToolTip": "CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaProgramViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:50:37.745Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "buyTickets.js",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\buyTickets.js",
-              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\buyTickets.js",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\buyTickets.js",
-              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\buyTickets.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-02T00:55:56.847Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "cinemas.js",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\cinemas.js",
-              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\cinemas.js",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\cinemas.js",
-              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\cinemas.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-02T00:56:16.507Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
               "Title": "_BuyTicketModal.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_BuyTicketModal.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_BuyTicketModal.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_BuyTicketModal.cshtml",
               "RelativeToolTip": "CinemaApp\\Views\\Shared\\_BuyTicketModal.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBIAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-02T00:53:38.691Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "20261202004804_SeedCinemasAndProjections.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 23,
+              "Title": "GetProjectionDatesResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Projection\\Response\\GetProjectionDatesResponseModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Projection\\Response\\GetProjectionDatesResponseModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Projection\\Response\\GetProjectionDatesResponseModel.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Projection\\Response\\GetProjectionDatesResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:48:04.301Z",
+              "WhenOpened": "2026-12-02T16:52:31.186Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 22,
+              "Title": "buyTickets.js",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\buyTickets.js",
+              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\buyTickets.js",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\buyTickets.js",
+              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\buyTickets.js",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAiwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T00:55:56.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Program.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Cinema\\Program.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Program.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Cinema\\Program.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAIBJwCoAAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-21T01:08:40.066Z",
+              "WhenOpened": "2026-12-02T00:49:59.283Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "CinemaConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 26,
+              "Title": "CinemaController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\CinemaController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\CinemaController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\CinemaController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\CinemaController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEgAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T21:02:29.297Z",
+              "WhenOpened": "2026-12-02T00:09:57.996Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "CinemaApp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 24,
+              "Title": "CinemaService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\CinemaService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\CinemaService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwFEAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T02:21:33.883Z",
+              "WhenOpened": "2026-12-02T00:21:16.963Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "GetAllCinemasResponseModel.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
-              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "DocumentIndex": 27,
+              "Title": "CinemaProgramViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Cinema\\CinemaProgramViewModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Cinema\\CinemaProgramViewModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Cinema\\CinemaProgramViewModel.cs",
+              "RelativeToolTip": "CinemaApp.Web.ViewModels\\Cinema\\CinemaProgramViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T00:20:20.911Z",
+              "WhenOpened": "2026-12-02T16:20:23.409Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 30,
               "Title": "CinemaIndexViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Cinema\\CinemaIndexViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Cinema\\CinemaIndexViewModel.cs",
@@ -1054,7 +968,371 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICinemaService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\ICinemaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:19:37.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserTicketIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
+              "RelativeToolTip": "CinemaApp.Web.ViewModels\\UserTicket\\UserTicketIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:53:30.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CinemaMovieViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaMovieViewModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaMovieViewModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaMovieViewModel.cs",
+              "RelativeToolTip": "CinemaApp.Web.ViewModels\\CinemaMovie\\CinemaMovieViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:50:37.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_MovieDetailsModal.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_MovieDetailsModal.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T01:10:35.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:17:23.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CinemaMovie.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\CinemaMovie.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data.Models\\CinemaMovie.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\CinemaMovie.cs",
+              "RelativeToolTip": "CinemaApp.Data.Models\\CinemaMovie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:46:02.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAIBJwDYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-20T16:45:59.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261202020952_AddShowtimeToUniquenessIndexOfProjections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T02:09:53.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CinemaMovieConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Configuration\\CinemaMovieConfiguration.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:03:15.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetUserAllTicketsResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Ticket\\Response\\GetUserAllTicketsResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:57:14.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Ticket\\Index.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Ticket\\Index.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Ticket\\Index.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Ticket\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T01:52:30.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CinemaApp.Services.Core.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\CinemaApp.Services.Core.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-22T00:21:28.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20261201210438_AddCinemaMovieMappingEntity.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261201210438_AddCinemaMovieMappingEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:04:38.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CinemaApp.Web.ViewModels.csproj",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
+              "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
+              "RelativeToolTip": "CinemaApp.Web.ViewModels\\CinemaApp.Web.ViewModels.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T00:01:37.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "error-pages.css",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\error-pages.css",
+              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\css\\error-pages.css",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\error-pages.css",
+              "RelativeToolTip": "CinemaApp\\wwwroot\\css\\error-pages.css",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-30T15:43:08.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "WatchlistController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\WatchlistController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\WatchlistController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\WatchlistController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\WatchlistController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:41:36.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "movies.js",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\movies.js",
+              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\movies.js",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\movies.js",
+              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\movies.js",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwFwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T00:56:48.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAmwKQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:16:16.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Index.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Cinema\\Index.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Cinema\\Index.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Cinema\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAADgvxMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T00:10:45.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CinemaMovieResponseData.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaMovieResponseData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:59:14.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CinemaProgramResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\CinemaProgramResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:58:59.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core\\Contracts\\IMovieService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBQwBMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T14:10:54.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "cinemas.js",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\cinemas.js",
+              "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\js\\cinemas.js",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\js\\cinemas.js",
+              "RelativeToolTip": "CinemaApp\\wwwroot\\js\\cinemas.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T00:56:16.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "20261202004804_SeedCinemasAndProjections.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261202004804_SeedCinemasAndProjections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:48:04.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "CinemaApp\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T01:08:40.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CinemaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
+              "RelativeToolTip": "CinemaApp.Data\\Configuration\\CinemaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T21:02:29.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CinemaApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CinemaApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:21:33.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "GetAllCinemasResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
+              "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
+              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
+              "RelativeToolTip": "CinemaApp.Services.Core.Data\\Cinema\\Response\\GetAllCinemasResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:20:20.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
               "Title": "_CinemaSearchAndFilter.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_CinemaSearchAndFilter.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_CinemaSearchAndFilter.cshtml",
@@ -1067,7 +1345,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 57,
               "Title": "UserTicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\UserTicketRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\UserTicketRepository.cs",
@@ -1080,7 +1358,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 58,
               "Title": "IUserTicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\IUserTicketRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\IUserTicketRepository.cs",
@@ -1093,7 +1371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 59,
               "Title": "TicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\TicketRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\TicketRepository.cs",
@@ -1106,7 +1384,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 60,
               "Title": "ITicketRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\ITicketRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\ITicketRepository.cs",
@@ -1119,7 +1397,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 136,
               "Title": "20261201233508_AddTicketsAndUserTicketsEntities.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201233508_AddTicketsAndUserTicketsEntities.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261201233508_AddTicketsAndUserTicketsEntities.cs",
@@ -1132,20 +1410,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 64,
               "Title": "20261201233240_AddTicketsAndUserTicketsEntities.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201233240_AddTicketsAndUserTicketsEntities.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261201233240_AddTicketsAndUserTicketsEntities.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201233240_AddTicketsAndUserTicketsEntities.cs",
               "RelativeToolTip": "CinemaApp.Data\\Migrations\\20261201233240_AddTicketsAndUserTicketsEntities.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T23:32:40.291Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T23:32:40.291Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 63,
               "Title": "UserTicket.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\UserTicket.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Models\\UserTicket.cs",
@@ -1158,7 +1434,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 65,
               "Title": "UserMovie.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\UserMovie.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Models\\UserMovie.cs",
@@ -1171,7 +1447,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 66,
               "Title": "Movie.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\Movie.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Models\\Movie.cs",
@@ -1184,7 +1460,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 61,
               "Title": "Ticket.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\Ticket.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Models\\Ticket.cs",
@@ -1197,33 +1473,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 62,
               "Title": "EntityValidation.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Common\\EntityValidation.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Common\\EntityValidation.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Common\\EntityValidation.cs",
               "RelativeToolTip": "CinemaApp.Data.Common\\EntityValidation.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAA5wBwAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBwAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T01:58:48.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "CinemaAppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\CinemaAppDbContext.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\CinemaAppDbContext.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\CinemaAppDbContext.cs",
-              "RelativeToolTip": "CinemaApp.Data\\CinemaAppDbContext.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBIAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T00:23:17.071Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 67,
               "Title": "UserTicketConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\UserTicketConfiguration.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\UserTicketConfiguration.cs",
@@ -1236,20 +1499,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "TicketConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
-              "RelativeToolTip": "CinemaApp.Data\\Configuration\\TicketConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T23:21:11.251Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 69,
               "Title": "UserMovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\UserMovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\UserMovieRepository.cs",
@@ -1262,7 +1512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 70,
               "Title": "MovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\MovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\MovieRepository.cs",
@@ -1275,7 +1525,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 71,
               "Title": "ISoftDeletableRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\Common\\ISoftDeletableRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\Common\\ISoftDeletableRepository.cs",
@@ -1288,7 +1538,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 68,
               "Title": "IUserMovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\IUserMovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\IUserMovieRepository.cs",
@@ -1301,7 +1551,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 72,
               "Title": "IRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\Common\\IRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\Common\\IRepository.cs",
@@ -1314,7 +1564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 73,
               "Title": "CinemaMovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\CinemaMovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\CinemaMovieRepository.cs",
@@ -1327,7 +1577,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 74,
               "Title": "ICinemaMovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\ICinemaMovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\ICinemaMovieRepository.cs",
@@ -1340,7 +1590,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 75,
               "Title": "CinemaRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\CinemaRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\CinemaRepository.cs",
@@ -1353,7 +1603,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 77,
               "Title": "ICinemaRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\ICinemaRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\ICinemaRepository.cs",
@@ -1366,7 +1616,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 76,
               "Title": "BaseSoftDeletableRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Common\\BaseSoftDeletableRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Common\\BaseSoftDeletableRepository.cs",
@@ -1379,7 +1629,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 78,
               "Title": "20261201210152_AddCinemaMovieMappingEntity.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261201210152_AddCinemaMovieMappingEntity.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261201210152_AddCinemaMovieMappingEntity.cs",
@@ -1390,7 +1640,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 79,
               "Title": "Cinema.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Models\\Cinema.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Models\\Cinema.cs",
@@ -1403,7 +1653,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 81,
               "Title": "PhoneRequiredActionFilter.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Filters\\PhoneRequiredActionFilter.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\Filters\\PhoneRequiredActionFilter.cs",
@@ -1416,7 +1666,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 80,
               "Title": "ISoftDeletableEntity.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data.Common\\Models\\ISoftDeletableEntity.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data.Common\\Models\\ISoftDeletableEntity.cs",
@@ -1429,33 +1679,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 126,
+              "DocumentIndex": 134,
               "Title": "Error.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Home\\Error.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Home\\Error.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Home\\Error.cshtml",
               "RelativeToolTip": "CinemaApp\\Views\\Home\\Error.cshtml",
-              "ViewState": "AgIAAAIAAAAAAAAAAIBZwDoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAABhwDoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-30T15:42:56.098Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
-              "Title": "CinemaApp.Web.Infrastructure.csproj",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
-              "RelativeToolTip": "CinemaApp.Web.Infrastructure\\CinemaApp.Web.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-30T16:53:19.719Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 82,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\ErrorViewModel.cs",
@@ -1468,20 +1705,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "ServiceCollectionExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
-              "RelativeDocumentMoniker": "CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
-              "RelativeToolTip": "CinemaApp.Web.Infrastructure\\Extensions\\ServiceCollectionExtensions.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T14:46:51.634Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 85,
               "Title": "IMovieRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Contracts\\IMovieRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Contracts\\IMovieRepository.cs",
@@ -1494,7 +1718,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 84,
               "Title": "MovieService.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\MovieService.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core\\MovieService.cs",
@@ -1507,7 +1731,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 83,
               "Title": "WatchlistService.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\WatchlistService.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core\\WatchlistService.cs",
@@ -1520,7 +1744,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 86,
               "Title": "BaseRepository.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Repository\\Common\\BaseRepository.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Repository\\Common\\BaseRepository.cs",
@@ -1533,7 +1757,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 88,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Index.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Movie\\Index.cshtml",
@@ -1546,7 +1770,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 90,
               "Title": "IWatchlistService.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\Contracts\\IWatchlistService.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core\\Contracts\\IWatchlistService.cs",
@@ -1559,7 +1783,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 89,
               "Title": "WatchlistServiceResponseStatus.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Watchlist\\Enums\\WatchlistServiceResponseStatus.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Watchlist\\Enums\\WatchlistServiceResponseStatus.cs",
@@ -1572,7 +1796,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 87,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Watchlist\\Index.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Watchlist\\Index.cshtml",
@@ -1585,7 +1809,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 91,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Details.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Movie\\Details.cshtml",
@@ -1598,7 +1822,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 92,
               "Title": "WatchlistServiceStatusResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Watchlist\\Response\\WatchlistServiceStatusResponseModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Watchlist\\Response\\WatchlistServiceStatusResponseModel.cs",
@@ -1611,7 +1835,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 93,
               "Title": "WatchlistMovieDataModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Watchlist\\Response\\WatchlistMovieDataModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Watchlist\\Response\\WatchlistMovieDataModel.cs",
@@ -1624,7 +1848,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 94,
               "Title": "AllMoviesIndexViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Movie\\AllMoviesIndexViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Movie\\AllMoviesIndexViewModel.cs",
@@ -1637,7 +1861,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 95,
               "Title": "WatchlistMovieViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Watchlist\\WatchlistMovieViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Watchlist\\WatchlistMovieViewModel.cs",
@@ -1650,7 +1874,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 96,
               "Title": "UserFullWatchlistResponseData.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Watchlist\\Response\\UserFullWatchlistResponseData.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Watchlist\\Response\\UserFullWatchlistResponseData.cs",
@@ -1663,7 +1887,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 125,
+              "DocumentIndex": 133,
               "Title": "20261129133641_AddUserMovieMappingEntity.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261129133641_AddUserMovieMappingEntity.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261129133641_AddUserMovieMappingEntity.cs",
@@ -1676,7 +1900,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 97,
               "Title": "UserMovieConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\UserMovieConfiguration.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\UserMovieConfiguration.cs",
@@ -1689,7 +1913,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 98,
               "Title": "20261129133150_AddUserMovieMappingEntity.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261129133150_AddUserMovieMappingEntity.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261129133150_AddUserMovieMappingEntity.cs",
@@ -1700,20 +1924,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 99,
               "Title": "MovieConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\MovieConfiguration.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Configuration\\MovieConfiguration.cs",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Configuration\\MovieConfiguration.cs",
               "RelativeToolTip": "CinemaApp.Data\\Configuration\\MovieConfiguration.cs",
-              "ViewState": "AgIAALQAAAAAAAAAAEBlwMwAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAK8AAAAAAAAAAOBvwMwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T02:06:32.965Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 100,
               "Title": "MovieDeleteViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Movie\\MovieDeleteViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Movie\\MovieDeleteViewModel.cs",
@@ -1726,7 +1950,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 101,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Delete.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Movie\\Delete.cshtml",
@@ -1739,20 +1963,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 102,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Edit.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Movie\\Edit.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Edit.cshtml",
               "RelativeToolTip": "CinemaApp\\Views\\Movie\\Edit.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAIBZwCwAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAACBjwCwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-26T10:35:58.263Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 103,
               "Title": "MovieBasicDataResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Response\\MovieBasicDataResponseModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Response\\MovieBasicDataResponseModel.cs",
@@ -1765,7 +1989,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 104,
               "Title": "EditMovieRequestData.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Request\\EditMovieRequestData.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Request\\EditMovieRequestData.cs",
@@ -1778,7 +2002,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 105,
               "Title": "MovieServiceResponseStatus.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Enums\\MovieServiceResponseStatus.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Enums\\MovieServiceResponseStatus.cs",
@@ -1791,7 +2015,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 106,
               "Title": "MovieServiceStatusResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Response\\MovieServiceStatusResponseModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Response\\MovieServiceStatusResponseModel.cs",
@@ -1804,7 +2028,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 107,
               "Title": "CreateMovieRequestData.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Request\\CreateMovieRequestData.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Request\\CreateMovieRequestData.cs",
@@ -1817,7 +2041,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 108,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\appsettings.json",
               "RelativeDocumentMoniker": "CinemaApp\\appsettings.json",
@@ -1830,7 +2054,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 110,
               "Title": "MovieDetailsViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Movie\\MovieDetailsViewModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Movie\\MovieDetailsViewModel.cs",
@@ -1843,7 +2067,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 109,
               "Title": "MovieExtendedDataResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Response\\MovieExtendedDataResponseModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Response\\MovieExtendedDataResponseModel.cs",
@@ -1856,7 +2080,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 111,
               "Title": "ErrorMessages.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\ErrorMessages.cs",
               "RelativeDocumentMoniker": "CinemaApp.GCommon\\ErrorMessages.cs",
@@ -1869,7 +2093,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 112,
               "Title": "MovieFormInputModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Web.ViewModels\\Movie\\MovieFormInputModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Web.ViewModels\\Movie\\MovieFormInputModel.cs",
@@ -1882,7 +2106,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 102,
+              "DocumentIndex": 113,
               "Title": "CinemaApp.Services.Core.csproj",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core\\CinemaApp.Services.Core.csproj",
@@ -1895,7 +2119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 103,
+              "DocumentIndex": 114,
               "Title": "BasicModelValidator.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Common\\Utilities\\BasicModelValidator.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Common\\Utilities\\BasicModelValidator.cs",
@@ -1908,20 +2132,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 104,
+              "DocumentIndex": 115,
               "Title": "Add.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Add.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Movie\\Add.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Movie\\Add.cshtml",
               "RelativeToolTip": "CinemaApp\\Views\\Movie\\Add.cshtml",
-              "ViewState": "AgIAACQAAAAAAAAAACBjwD0AAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAIBpwD0AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-21T15:52:27.476Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 106,
+              "DocumentIndex": 116,
               "Title": "MovieFormViewModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\AppData\\Local\\Temp\\{A79778CF-1B3D-4972-9668-65711A7168D5}\\{7D99D3C3-20B4-491B-B712-D76FA5474142}\\MovieFormViewModel.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\{A79778CF-1B3D-4972-9668-65711A7168D5}\\{7D99D3C3-20B4-491B-B712-D76FA5474142}\\MovieFormViewModel.cs",
@@ -1932,20 +2156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 105,
-              "Title": "InputValidationConstants.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\InputValidationConstants.cs",
-              "RelativeDocumentMoniker": "CinemaApp.GCommon\\InputValidationConstants.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.GCommon\\InputValidationConstants.cs",
-              "RelativeToolTip": "CinemaApp.GCommon\\InputValidationConstants.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAQwD0AAABVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T15:54:48.204Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 107,
+              "DocumentIndex": 117,
               "Title": "EntityConstants.cs",
               "DocumentMoniker": "C:\\Users\\georg\\AppData\\Local\\Temp\\{A79778CF-1B3D-4972-9668-65711A7168D5}\\{9BCA2F44-51A8-485F-BAD4-273D14758A99}\\EntityConstants.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\{A79778CF-1B3D-4972-9668-65711A7168D5}\\{9BCA2F44-51A8-485F-BAD4-273D14758A99}\\EntityConstants.cs",
@@ -1956,33 +2167,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 109,
+              "DocumentIndex": 119,
               "Title": "cinema-styles.css",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\cinema-styles.css",
               "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\css\\cinema-styles.css",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\cinema-styles.css",
               "RelativeToolTip": "CinemaApp\\wwwroot\\css\\cinema-styles.css",
-              "ViewState": "AgIAABEAAAAAAAAAACBjwCwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAIBpwCwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-11-21T00:51:46.56Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 111,
+              "DocumentIndex": 121,
               "Title": "site.css",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\css\\site.css",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\site.css",
               "RelativeToolTip": "CinemaApp\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAAAsAAAAAAAAAACBjwBQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBpwBQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-11-21T14:56:13.938Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 108,
+              "DocumentIndex": 118,
               "Title": "_Layout.cshtml.css",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Shared\\_Layout.cshtml.css",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Shared\\_Layout.cshtml.css",
@@ -1995,7 +2206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 110,
+              "DocumentIndex": 120,
               "Title": "user.css",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\wwwroot\\css\\user.css",
               "RelativeDocumentMoniker": "CinemaApp\\wwwroot\\css\\user.css",
@@ -2008,7 +2219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 112,
+              "DocumentIndex": 122,
               "Title": "GetAllMoviesResponseModel.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Services.Core.Data\\Movie\\Response\\GetAllMoviesResponseModel.cs",
               "RelativeDocumentMoniker": "CinemaApp.Services.Core.Data\\Movie\\Response\\GetAllMoviesResponseModel.cs",
@@ -2021,7 +2232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 124,
+              "DocumentIndex": 132,
               "Title": "20261121020426_AddMovieEntity.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261121020426_AddMovieEntity.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261121020426_AddMovieEntity.cs",
@@ -2034,7 +2245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 113,
+              "DocumentIndex": 123,
               "Title": "Movie.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Downloads\\models-resources\\Movie.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\models-resources\\Movie.cs",
@@ -2045,7 +2256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 115,
+              "DocumentIndex": 125,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
@@ -2058,7 +2269,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 116,
+              "DocumentIndex": 126,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
@@ -2071,46 +2282,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 118,
+              "DocumentIndex": 127,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
               "RelativeToolTip": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAAA4AAAAAAAAAACBjwCEAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBpwCEAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-21T01:39:19.55Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 117,
-              "Title": "Register.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "RelativeToolTip": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAArwFIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T01:35:17.523Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 120,
+              "DocumentIndex": 129,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeToolTip": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
-              "ViewState": "AgIAAAQAAAAAAAAAACBjwB8AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBpwB8AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-21T01:36:22.014Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 119,
+              "DocumentIndex": 128,
               "Title": "Login.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "CinemaApp\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
@@ -2123,20 +2321,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 114,
+              "DocumentIndex": 124,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "CinemaApp\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "CinemaApp\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAsAAAAAAAAAACBjwCwAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBpwCwAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-21T01:07:26.848Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 121,
+              "DocumentIndex": 130,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp\\appsettings.Development.json",
               "RelativeDocumentMoniker": "CinemaApp\\appsettings.Development.json",
@@ -2149,7 +2347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 123,
+              "DocumentIndex": 131,
               "Title": "20261121002446_InitialIdentitySchema.cs",
               "DocumentMoniker": "C:\\Users\\georg\\Desktop\\SoftUni\\ASP.NET Advanced\\Workshop\\CinemaApp.Data\\Migrations\\20261121002446_InitialIdentitySchema.cs",
               "RelativeDocumentMoniker": "CinemaApp.Data\\Migrations\\20261121002446_InitialIdentitySchema.cs",
@@ -2158,19 +2356,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-21T00:24:46.552Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 122,
-              "Title": "secrets.json",
-              "DocumentMoniker": "C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
-              "ToolTip": "C:\\Users\\georg\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\aspnet-CinemaApp-fb67cf4f-5dd5-440c-aa61-357b7c80d9cd\\secrets.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-20T20:21:06.134Z",
               "EditorCaption": ""
             }
           ]

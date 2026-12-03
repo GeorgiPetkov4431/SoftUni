@@ -1,0 +1,317 @@
+﻿20 matches found: 
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\wwwroot\js\buyTickets.js>
+    // Lines 53 to 82
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\buyTickets.js>
+    // Lines 21 to 47
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\buyTickets.js>
+    File: `Entity Framework Core/10. Best Practices and Architecture/MoviesApp/wwwroot/js/buyTickets.js`
+```javascript
+/*...*/$(document).ready(function () {
+    $(".buy-ticket-btn").on("click", function () {
+        const cinemaId = $(this).attr("data-cinema-id");
+        const cinemaName = $(this).attr("data-cinema-name");
+        const movieId = $(this).attr("data-movie-id");
+        const movieName = $(this).attr("data-movie-name");
+
+        console.log("Cinema ID:", cinemaId);
+        console.log("Cinema Name:", cinemaName);
+        console.log("Movie ID:", movieId);
+        console.log("Movie Name:", movieName);
+
+        if (!cinemaId || !movieId) {
+            Swal.fire("Error!", "Missing Cinema ID or Movie ID.", "error");
+            return;
+        }
+
+        $("#cinemaId").val(cinemaId);
+        $("#movieId").val(movieId);
+        $("#cinemaNamePlaceholder").text(cinemaName);
+        /*...*/
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\09. Entity Framework Core Essentials for ASP.NET\MoviesApp\wwwroot\js\buyTickets.js>
+    File: `Entity Framework Core/09. Entity Framework Core Essentials for ASP.NET/MoviesApp/wwwroot/js/buyTickets.js`
+```javascript
+/*...*/$(document).ready(function () {
+    $(".buy-ticket-btn").on("click", function () {
+        const cinemaId = $(this).attr("data-cinema-id");
+        const cinemaName = $(this).attr("data-cinema-name");
+        const movieId = $(this).attr("data-movie-id");
+        const movieName = $(this).attr("data-movie-name");
+
+        console.log("Cinema ID:", cinemaId);
+        console.log("Cinema Name:", cinemaName);
+        console.log("Movie ID:", movieId);
+        console.log("Movie Name:", movieName);
+
+        if (!cinemaId || !movieId) {
+            Swal.fire("Error!", "Missing Cinema ID or Movie ID.", "error");
+            return;
+        }
+
+        $("#cinemaId").val(cinemaId);
+        $("#movieId").val(movieId);
+        $("#cinemaNamePlaceholder").text(cinemaName);
+        /*...*/
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\09. Entity Framework Core Essentials for ASP.NET\MoviesApp\wwwroot\js\buyTickets.js>
+    // Lines 21 to 46
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\WebProject\WebProject\Controllers\PostController.cs>
+    File: `ProgrammingFundamentals/WebProject/WebProject/Controllers/PostController.cs`
+```c#
+/*...*/using Microsoft.AspNetCore.Mvc;
+using WebProject.Models;
+
+namespace WebProject.Controllers
+{
+    public class PostController : Controller
+    {
+        private static List<PostModel> _posts = new();
+        public IActionResult Index()
+        {
+            return View(_posts);
+        }
+
+        [HttpPost]
+        public IActionResult Index(string title, string description)
+        {
+            PostModel post = new()
+            {
+                Title = title,
+                Description = description
+            };
+            _posts.Add(post);
+
+            return View(_posts);
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\WebProject\WebProject\Controllers\HomeController.cs>
+    File: `ProgrammingFundamentals/WebProject/WebProject/Controllers/HomeController.cs`
+```c#
+using System.Diagnostics;
+using Microsoft.AspNetCore.Mvc;
+using WebProject.Models;
+
+namespace WebProject.Controllers
+{
+    public class HomeController : Controller
+    {
+        private readonly ILogger<HomeController> _logger;
+
+        public HomeController(ILogger<HomeController> logger)
+        {
+            _logger = logger;
+        }
+
+        public IActionResult Index()
+        {
+            return View();
+        }
+
+        public IActionResult Privacy()
+        {
+            return View();
+        }
+
+        [HttpGet]
+        public IActionResult Numbers()
+        {
+            ViewBag.Count = 0;
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Numbers(int count)
+        {
+            ViewBag.Count = count;
+            return View();
+        }
+
+        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error()
+        {
+            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\01. ASP.NET Core Basics\MvcIntro_Sept26\MvcIntro\Controllers\ProductsController.cs>
+    File: `ASP.NET Fundamentals/01. ASP.NET Core Basics/MvcIntro_Sept26/MvcIntro/Controllers/ProductsController.cs`
+```c#
+/*...*/using Microsoft.AspNetCore.Mvc;
+
+namespace MvcIntro.Controllers
+{
+    public class ProductsController : Controller
+    {
+        private static readonly IEnumerable<string> products = new List<string>
+        {
+            "Laptops",
+            "Gaming Consoles",
+            "TVs"
+        };
+
+        public IActionResult Index()
+        {
+            ViewData["Products"] = products;
+
+            return this.View();
+        }
+
+        public IActionResult Details(int? id)
+        {
+            if (id == null)
+            {
+                return this.BadRequest("Something was wrong with your request. Please try again!");
+            }
+            if (id <= 0)
+            {
+                return this.NotFound("Product not found.");
+            }
+
+            return this.Ok($"Product details: {id}");
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\05. URLs and Views\GameZone\Controllers\GameController.cs>
+    // Lines 15 to 146
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\Basic Web Project\ParkingSystem\Program.cs>
+    File: `ProgrammingFundamentals/Basic Web Project/ParkingSystem/Program.cs`
+```c#
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+builder.Services.AddControllersWithViews();
+
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+if (!app.Environment.IsDevelopment())
+{
+    app.UseExceptionHandler("/Home/Error");
+    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+    app.UseHsts();
+}
+
+app.UseHttpsRedirection();
+app.UseStaticFiles();
+
+app.UseRouting();
+
+app.UseAuthorization();
+
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.Run();
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\MS SQL\04. Built-in Functions\19.PeopleTable.sql>
+    File: `MS SQL/04. Built-in Functions/19.PeopleTable.sql`
+```tsql
+USE [DBIntroMay26]
+
+GO
+
+CREATE TABLE People
+(
+	[Id] INT PRIMARY KEY IDENTITY,
+	[Name] VARCHAR(50) NOT NULL,
+	[Birthdate] DATE NOT NULL
+)
+
+INSERT INTO [People] VALUES
+	('Victor', '2000-12-07'),
+	('Steven','1992-09-10'),
+	('Stephen','1910-09-19'),
+	('John','2010-01-06')
+
+SELECT [Name],
+		DATEDIFF(YEAR, [Birthdate], GETDATE()) AS [Age in Years],
+		DATEDIFF(MONTH, [Birthdate], GETDATE()) AS [Age in Months],
+		DATEDIFF(DAY, [Birthdate], GETDATE()) AS [Age in Days],
+		DATEDIFF(MINUTE, [Birthdate], GETDATE()) AS [Age in Minutes]
+FROM [People]
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\SOLID - Exercises\Logger.ConsoleApp\log.html>
+    File: `C# OOP/SOLID - Exercises/Logger.ConsoleApp/log.html`
+```html
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Log Report</title>
+</head>
+<body>
+    <ul>
+        <li>Date: 3/31/2025 5:23:54 PM - Fatal - mscorlib.dll does not respond</li>
+    </ul>
+</body>
+</html>
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\02. Entity Framework Introduction\EFCore_Introduction\EFCore_Introduction\StartUp.cs>
+    // Lines 295 to 320
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\02. Entity Framework Introduction\EFCore_Introduction\EFCore_Introduction\StartUp.cs>
+    // Lines 295 to 320
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\04. Model Binding and Validation\EventManager_Sep26\EventManager\Common\ApplicationConstants.cs>
+    File: `ASP.NET Fundamentals/04. Model Binding and Validation/EventManager_Sep26/EventManager/Common/ApplicationConstants.cs`
+```c#
+/*...*/namespace EventManager.Common
+{
+    public static class ApplicationConstants
+    {
+        public const string DateTimeFormat = "dd MMM yyyy, HH:mm";
+        public const int EntitiesPerPage = 20;
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\04. Model Binding and Validation\EventManager_Sep26\EventManager\Views\Events\Index.cshtml>
+    // Lines 55 to 85
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp.GCommon\ApplicationConstants.cs>
+    File: `ASP.NET Advanced/Workshop/CinemaApp.GCommon/ApplicationConstants.cs`
+```c#
+/*...*/namespace CinemaApp.GCommon
+{
+    public static class ApplicationConstants
+    {
+        public const string MovieReleaseDateFormat = "dd/MM/yyyy";
+        public const string DefaultImageUrl = "~/images/default-image.png";
+        public const string PricesFormat = "F2";
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\MS SQL\02. CRUD\databases\SoftUni-Database.sql>
+    // Lines 1242 to 1251
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\02. Entity Framework Introduction\databases\SoftUni-Database.sql>
+    // Lines 1014 to 1029
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\02. Entity Framework Introduction\databases\SoftUni-Database.sql>
+    // Lines 1137 to 1146
+</match>

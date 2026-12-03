@@ -1,9 +1,11 @@
 ﻿namespace CinemaApp.Data
 {
     using CinemaApp.Data.Models;
+    using Microsoft.AspNetCore.Identity;
     using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
     using Microsoft.EntityFrameworkCore;
-    public class CinemaAppDbContext : IdentityDbContext
+
+    public class CinemaAppDbContext : IdentityDbContext<IdentityUser, IdentityRole, string>
     {
         public CinemaAppDbContext(DbContextOptions<CinemaAppDbContext> options)
             : base(options)

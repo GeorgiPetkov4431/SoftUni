@@ -65,5 +65,21 @@ namespace CinemaApp.Services.Core
 
             return responseData;
         }
+
+        public async Task<string?> GetCinemaNameByIdAsync(Guid cinemaId)
+        {
+            Cinema? dbCinema = await this._cinemaRepository
+                .AllAsNoTracking()
+                .SingleOrDefaultAsync(c => c.Id == cinemaId);
+
+            string cinemaName = null;
+
+            if (dbCinema != null)
+            {
+                cinemaName = dbCinema.Name;
+            }
+
+            return cinemaName;
+        }
     }
 }

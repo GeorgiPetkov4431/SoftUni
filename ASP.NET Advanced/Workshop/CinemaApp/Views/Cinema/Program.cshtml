@@ -1,5 +1,6 @@
-﻿@using CinemaApp.Web.ViewModels.CinemaMovie
-@model IEnumerable<CinemaProgramViewModel>
+﻿@using CinemaApp.Web.ViewModels.Cinema
+@using CinemaApp.Web.ViewModels.CinemaMovie
+@model CinemaProgramViewModel
 
 @{
     ViewData["Title"] = "Cinema Program";
@@ -8,14 +9,14 @@
 <div class="cinema-bg bg-dark text-light">
     <div class="container mt-4">
         <div class="d-flex justify-content-between align-items-center mb-3">
-            <h1 class="text-light fw-bold">Now Showing @@ @ViewData["CinemaData"]</h1>
+            <h1 class="text-light fw-bold">Now Showing @@ @Model.CinemaName</h1>
             <a asp-controller="Cinema" asp-action="Index" class="btn btn-secondary fw-bold">
                 <i class="bi bi-arrow-left"></i> Back to Cinemas
             </a>
         </div>
 
         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3" id="movieContainer">
-            @foreach (var movie in Model)
+            @foreach (CinemaMovieViewModel movie in Model.Movies)
             {
                 <div class="col movie-card">
                     <div class="card shadow-lg border-0 rounded-3 h-100 cinema-program-card p-3">
@@ -37,8 +38,8 @@
                                 @if (User?.Identity?.IsAuthenticated ?? false && !User.IsInRole("Admin") && !User.IsInRole("Manager"))
                                 {
                                     <button class="btn btn-outline-success rounded-pill buy-ticket-btn fw-bold"
-                                            data-cinema-id="@ViewData["CinemaId"]?.ToString()"
-                                            data-cinema-name="@ViewData["CinemaName"]?.ToString()"
+                                            data-cinema-id="@Model.CinemaId.ToString()"
+                                            data-cinema-name="@Model.CinemaName"
                                             data-movie-id="@movie.Id.ToString()"
                                             data-movie-name="@movie.Title">
                                         <i class="fas fa-ticket-alt"></i> Buy Ticket
@@ -60,6 +61,7 @@
 @section Scripts {
     <script src="~/js/movies.js"></script>
     <script src="~/js/pagination.js"></script>
+    <script src="~/js/buyTickets.js"></script>
 }
 
 @await Html.PartialAsync("_BuyTicketModal")
