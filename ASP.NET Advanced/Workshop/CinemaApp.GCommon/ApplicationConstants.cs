@@ -6,5 +6,11 @@
         public const string DefaultImageUrl = "~/images/default-image.png";
         public const string PricesFormat = "F2";
         public const string UserRoleName = "User";
+        public const string AdminRoleName = "Admin";
+        public const string ApplicationHomePagePath = "/";
+
+        public const string SuccessNotificationKey = "SuccessMessage";
+        public const string WarningNotificationKey = "WarningMessage";
+        public const string ErrorNotificationKey = "ErrorMessage";
     }
 }

@@ -6,8 +6,13 @@ namespace CinemaApp.Web
     using CinemaApp.Services.Core.Contracts;
     using CinemaApp.Web.Infrastructure.Extensions;
     using CinemaApp.Web.Infrastructure.Filters;
+    using CinemaApp.Web.Infrastructure.Utilities;
+    using CinemaApp.Web.Infrastructure.Utilities.Contracts;
     using Microsoft.AspNetCore.Identity;
     using Microsoft.EntityFrameworkCore;
+    using Sidio.Sitemap.AspNetCore.Middleware;
+    using Sidio.Sitemap.Core.Services;
+
     public class Program
     {
         public static void Main(string[] args)
@@ -31,6 +36,8 @@ namespace CinemaApp.Web
             builder.Services.AddScoped<ICinemaService, CinemaService>();
             builder.Services.AddScoped<ITicketService, TicketService>();
             builder.Services.AddScoped<IProjectionService, ProjectionService>();
+
+            builder.Services.AddScoped<ISlugGenerator, SlugGenerator>();
 
             /* Setup of example CORS policy */
             /* .AllowAnyOrigin() should be used only for CDN API Endpoint */
@@ -62,6 +69,20 @@ namespace CinemaApp.Web
                 .AddDefaultTokenProviders()
                 .AddDefaultUI()
                 .AddEntityFrameworkStores<CinemaAppDbContext>();
+
+            /* Degrades performance, but increases reactivity in case of user deletion */
+            builder.Services.Configure<SecurityStampValidatorOptions>(opt =>
+            {
+                opt.ValidationInterval = TimeSpan.FromMinutes(1);
+            });
+
+            builder.Services.AddHttpContextAccessor()
+                .AddDefaultSitemapServices()
+                .AddSitemapMiddleware(opt =>
+                {
+                    opt.EndpointInclusionMode = EndpointInclusionMode.OptOut;
+                    opt.CacheEnabled = true;
+                });
 
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
@@ -97,11 +118,16 @@ namespace CinemaApp.Web
             app.UseAuthentication();
             app.UseAuthorization();
 
+            app.UseAdminHomePageRedirection("/Admin/Home");
+
             app.UseCors("AllowSoftUniDomain");
 
             app.MapControllerRoute(
                 name: "areas",
                 pattern: "{area:exists}/{controller=Home}/{action=Index}/{id?}");
+            app.MapControllerRoute(
+                name: "slug",
+                pattern: "{controller=Cinema}/{action=Index}/{slug:exists}/{id:exists}");
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");

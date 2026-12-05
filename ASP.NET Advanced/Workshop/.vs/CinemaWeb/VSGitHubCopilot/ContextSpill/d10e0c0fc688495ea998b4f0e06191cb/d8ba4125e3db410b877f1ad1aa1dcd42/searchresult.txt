@@ -1,0 +1,189 @@
+﻿24 matches found: 
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\userManagement.js>
+    File: `Entity Framework Core/10. Best Practices and Architecture/MoviesApp/wwwroot/js/userManagement.js`
+```javascript
+/*...*/function setRoleValue(userId, inputId) {
+    var dropdown = document.getElementById('roleDropdown-' + userId);
+    var input = document.getElementById(inputId + '-' + userId);
+    input.value = dropdown.value;
+}
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\userManagement.js>
+    File: `Entity Framework Core/10. Best Practices and Architecture/MoviesApp/wwwroot/js/userManagement.js`
+```javascript
+/*...*/function setRoleValue(userId, inputId) {
+    var dropdown = document.getElementById('roleDropdown-' + userId);
+    var input = document.getElementById(inputId + '-' + userId);
+    input.value = dropdown.value;
+}
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 1\Homies_CSharp_Web_Oct26\Homies\Controllers\EventController.cs>
+    // Lines 215 to 251
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 1\Homies_CSharp_Web_Oct26\Homies\Controllers\EventController.cs>
+    // Lines 24 to 50
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\adminManagement.js>
+    // Lines 23 to 37
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\adminManagement.js>
+    File: `Entity Framework Core/10. Best Practices and Architecture/MoviesApp/wwwroot/js/adminManagement.js`
+```javascript
+/*...*/document.addEventListener("DOMContentLoaded", function () {
+    window.confirmToggleDelete = function (cinemaId, action) {
+        Swal.fire({
+            title: "Are you sure?",
+            text: "Do you really want to " + action + " this cinema?",
+            icon: action === "delete" ? "warning" : "info",
+            showCancelButton: true,
+            confirmButtonColor: action === "delete" ? "#d33" : "#ffc107",
+            cancelButtonColor: "#6c757d",
+            confirmButtonText: "Yes, " + action.charAt(0).toUpperCase() + action.slice(1),
+            cancelButtonText: "Cancel"
+        }).then((result) => {
+            if (result.isConfirmed) {
+                document.getElementById("toggleDeleteForm-" + cinemaId).submit();
+            }
+        });
+    };
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    window.confirmToggleDeleteMovie = function (movieId, action) {
+        Swal.fire({
+            title: "Are you sure?",
+            /*...*/
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 1\Homies_CSharp_Web_Oct26\Homies\ViewModels\Type\TypeDropdownViewModel.cs>
+    File: `ASP.NET Fundamentals/Workshop 1/Homies_CSharp_Web_Oct26/Homies/ViewModels/Type/TypeDropdownViewModel.cs`
+```c#
+/*...*/namespace Homies.ViewModels.Type
+{
+    public class TypeDropdownViewModel
+    {
+        /* Data flow is from TRUSTED Serverto UNRUSTED Client -> No Model Validation */
+        public int Id { get; set; }
+
+        public string Name { get; set; } = null!;
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\05. URLs and Views\GameZone\Views\Shared\_Layout.cshtml>
+    // Lines 16 to 34
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\05. URLs and Views\GameZone\Views\Shared\_Layout.cshtml>
+    // Lines 66 to 70
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\09. Entity Framework Core Essentials for ASP.NET\MoviesApp\Views\Shared\_Layout.cshtml>
+    // Lines 20 to 37
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\manageShowtimes.js>
+    // Lines 40 to 62
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\WebProject\WebProject\wwwroot\lib\bootstrap\LICENSE>
+    File: `ProgrammingFundamentals/WebProject/WebProject/wwwroot/lib/bootstrap/LICENSE`
+```text
+The MIT License (MIT)
+
+Copyright (c) 2011-2021 Twitter, Inc.
+Copyright (c) 2011-2021 The Bootstrap Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+...
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\07. ASP.NET Core Identity\IdentityNotes_CSharp_Web_Oct26\IdentityNotes\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 36 to 49
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\03. Razor Views and Layouts\BookShelf_Sep26\BookShelf\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 36 to 48
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\03. Razor Views and Layouts\BookShelf_Sep26\BookShelf\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 36 to 48
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\06. Layers, Services, DI and Asynchronous Processing\Homies_CSharp_Web_Oct26\Homies\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 37 to 50
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\04. Model Binding and Validation\EventManager_Sep26\EventManager\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 37 to 49
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\09. Entity Framework Core Essentials for ASP.NET\MoviesApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 54 to 67
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 2\BookVerse_CSharp_Web_Oct26\BookVerse.Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt>
+    // Lines 50 to 64
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\Basic Web Project\ParkingSystem\Views\Shared\_Layout.cshtml>
+    // Lines 15 to 39
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 2\BookVerse_CSharp_Web_Oct26\BookVerse.Web\Views\Shared\_Layout.cshtml>
+    // Lines 40 to 63
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\Workshop 1\Homies_CSharp_Web_Oct26\Homies\Views\Shared\_Layout.cshtml>
+    // Lines 16 to 31
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Fundamentals\06. Layers, Services, DI and Asynchronous Processing\Homies-Demo_Code\Homies\Views\Shared\_Layout.cshtml>
+    // Lines 16 to 31
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ProgrammingFundamentals\WebProject\WebProject\Views\Shared\_Layout.cshtml.css>
+    File: `ProgrammingFundamentals/WebProject/WebProject/Views/Shared/_Layout.cshtml.css`
+```css
+﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a {
+  color: #0077cc;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy {
+...
+```
+</match>

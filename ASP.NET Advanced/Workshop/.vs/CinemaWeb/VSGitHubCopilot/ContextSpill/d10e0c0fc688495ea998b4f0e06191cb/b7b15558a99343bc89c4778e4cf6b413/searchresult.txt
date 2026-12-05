@@ -1,0 +1,347 @@
+﻿18 matches found: 
+<match path=C:\Users\georg\Desktop\SoftUni\C# Advanced\Streams, Files and Directories Lab\SplitMergeBinaryFile\SplitMergeBinaryFile.cs>
+    File: `C# Advanced/Streams, Files and Directories Lab/SplitMergeBinaryFile/SplitMergeBinaryFile.cs`
+```c#
+/*...*/namespace SplitMergeBinaryFile
+{
+    using System;
+    using System.IO;
+    using System.Linq;
+
+    public class SplitMergeBinaryFile
+    {
+        static void Main()
+        {
+            string sourceFilePath = @"..\..\..\Files\example.png";
+            string joinedFilePath = @"..\..\..\Files\example-joined.png";
+            string partOnePath = @"..\..\..\Files\part-1.bin";
+            string partTwoPath = @"..\..\..\Files\part-2.bin";
+
+            SplitBinaryFile(sourceFilePath, partOnePath, partTwoPath);
+            MergeBinaryFiles(partOnePath, partTwoPath, joinedFilePath);
+        }
+
+        public static void SplitBinaryFile(string sourceFilePath, string partOneFilePath, string partTwoFilePath)
+        {
+        }
+
+        public static void MergeBinaryFiles(string partOneFilePath, string partTwoFilePath, string joinedFilePath)
+        {
+        }
+    }
+}
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# Advanced\Streams, Files and Directories Lab\SplitMergeBinaryFile\SplitMergeBinaryFile.cs>
+    File: `C# Advanced/Streams, Files and Directories Lab/SplitMergeBinaryFile/SplitMergeBinaryFile.cs`
+```c#
+/*...*/namespace SplitMergeBinaryFile
+{
+    using System;
+    using System.IO;
+    using System.Linq;
+
+    public class SplitMergeBinaryFile
+    {
+        static void Main()
+        {
+            string sourceFilePath = @"..\..\..\Files\example.png";
+            string joinedFilePath = @"..\..\..\Files\example-joined.png";
+            string partOnePath = @"..\..\..\Files\part-1.bin";
+            string partTwoPath = @"..\..\..\Files\part-2.bin";
+
+            SplitBinaryFile(sourceFilePath, partOnePath, partTwoPath);
+            MergeBinaryFiles(partOnePath, partTwoPath, joinedFilePath);
+        }
+
+        public static void SplitBinaryFile(string sourceFilePath, string partOneFilePath, string partTwoFilePath)
+        {
+        }
+
+        public static void MergeBinaryFiles(string partOneFilePath, string partTwoFilePath, string joinedFilePath)
+        {
+        }
+    }
+}
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\06. Food Shortage\Models\Pet.cs>
+    File: `C# OOP/Interfaces and Abstraction/06. Food Shortage/Models/Pet.cs`
+```c#
+/*...*/using FoodShortage.Models.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace FoodShortage.Models
+{
+    public class Pet : INameable, IBirthable
+    {
+        public Pet(string name, string birthDate)
+        {
+            this.Name = name;
+            this.BirthDate = birthDate;
+        }
+
+        public string Name { get; private set; }
+
+        public string BirthDate { get; private set; }
+
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\05. Birthday Celebrations\Models\Citizen.cs>
+    File: `C# OOP/Interfaces and Abstraction/05. Birthday Celebrations/Models/Citizen.cs`
+```c#
+/*...*/using BirthdayCelebrations.Models.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BirthdayCelebrations.Models
+{
+    public class Citizen : INameable, IIdentifiable, IBirthable
+    {
+        public Citizen(string name, int age, string id, string birthDate)
+        {
+            this.Name = name;
+            this.Age = age;
+            this.ID = id;
+            this.BirthDate = birthDate;
+        }
+
+        public string Name { get; private set; }
+
+        public int Age { get; private set; }
+
+        public string ID { get; private set; }
+
+        public string BirthDate { get; private set; }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\05. Birthday Celebrations\Models\Citizen.cs>
+    File: `C# OOP/Interfaces and Abstraction/05. Birthday Celebrations/Models/Citizen.cs`
+```c#
+/*...*/using BirthdayCelebrations.Models.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BirthdayCelebrations.Models
+{
+    public class Citizen : INameable, IIdentifiable, IBirthable
+    {
+        public Citizen(string name, int age, string id, string birthDate)
+        {
+            this.Name = name;
+            this.Age = age;
+            this.ID = id;
+            this.BirthDate = birthDate;
+        }
+
+        public string Name { get; private set; }
+
+        public int Age { get; private set; }
+
+        public string ID { get; private set; }
+
+        public string BirthDate { get; private set; }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\02. Multiple Implementation\Citizen.cs>
+    File: `C# OOP/Interfaces and Abstraction/02. Multiple Implementation/Citizen.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace PersonInfo
+{
+    public class Citizen : IPerson, IIdentifiable, IBirthable
+    {
+        public Citizen(string name, int age, string id, string birthdate)
+        {
+            this.Name = name;
+            this.Age = age;
+            this.Id = id;
+            this.Birthdate = birthdate;
+        }
+
+        public string Name { get; private set; }
+
+        public int Age { get; private set; }
+        
+        public string Id { get; private set; }
+
+        public string Birthdate { get; private set; }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\02. Multiple Implementation\Citizen.cs>
+    File: `C# OOP/Interfaces and Abstraction/02. Multiple Implementation/Citizen.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace PersonInfo
+{
+    public class Citizen : IPerson, IIdentifiable, IBirthable
+    {
+        public Citizen(string name, int age, string id, string birthdate)
+        {
+            this.Name = name;
+            this.Age = age;
+            this.Id = id;
+            this.Birthdate = birthdate;
+        }
+
+        public string Name { get; private set; }
+
+        public int Age { get; private set; }
+        
+        public string Id { get; private set; }
+
+        public string Birthdate { get; private set; }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Inheritance\01. Person\Person.cs>
+    File: `C# OOP/Inheritance/01. Person/Person.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace InhertanceExercise
+{
+    public class Person
+    {
+        private string name;
+        private int age;
+        public Person(string  name, int age)
+        {
+            Name = name;
+            Age = age;
+        }
+        public string Name
+        {
+            get { return this.name; }
+            set { this.name = value; }
+        }
+
+        public virtual int Age
+        {
+            get { return this.age; }
+            set
+            {
+                if (value > 0)
+                {
+                    this.age = value;
+                }
+            }
+        }
+
+        public override string ToString()
+        {
+            return $"{GetType().Name} -> Name: {Name}, Age: {Age}";
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\MS SQL\01. Databases Introduction\02.CreateTablePeople.sql>
+    File: `MS SQL/01. Databases Introduction/02.CreateTablePeople.sql`
+```tsql
+-- Problem 05
+-- I. Using TRUNCATE
+TRUNCATE TABLE [Minions]
+
+-- II. Using DELETE
+DELETE FROM [Minions]
+
+GO
+
+-- Problem 06
+DROP TABLE [Minions]
+
+GO
+
+DROP TABLE [Towns]
+
+GO
+
+-- Problem 07
+CREATE TABLE [People](
+	[Id] INT PRIMARY KEY IDENTITY,
+	[Name] NVARCHAR(200) NOT NULL,
+	[Picture] VARBINARY(MAX),
+	[Height] DECIMAL(3, 2),
+	[Weight] DECIMAL(5, 2),
+	[Gender] CHAR(1) NOT NULL,
+	CHECK ([Gender] = 'm' OR [Gender] = 'f'),
+	[BirthDate] DATE NOT NULL,
+	[Biography] NVARCHAR(MAX)
+)
+
+GO
+
+INSERT INTO [People]([Name], [Height], [Weight], [Gender], [BirthDate])
+VALUES
+('Pesho', 1.65, 70.6, 'm', '2003-01-07'),
+...
+```
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# OOP\Interfaces and Abstraction\05. Birthday Celebrations\StartUp.cs>
+    // Lines 12 to 42
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\Views\Shared\_Layout.cshtml.css>
+    // Lines 36 to 48
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp\Program.cs>
+    // Lines 38 to 66
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\09. Entity Framework Core Essentials for ASP.NET\MoviesApp\wwwroot\css\user.css>
+    // Lines 37 to 72
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp.Data\Configuration\MovieConfiguration.cs>
+    // Lines 61 to 74
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\css\user.css>
+    // Lines 38 to 74
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\C# Advanced\Streams, Files and Directories Exercise\CopyBinaryFile\CopyBinaryFile.cs>
+    // Lines 6 to 30
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\Entity Framework Core\10. Best Practices and Architecture\MoviesApp\wwwroot\js\showtimeSetup.js>
+    // Lines 110 to 138
+</match>
+<match path=C:\Users\georg\Desktop\SoftUni\ASP.NET Advanced\Workshop\CinemaApp.Data\Migrations\20261121021355_SeedInitialMoviesData.cs>
+    // Lines 24 to 25
+</match>

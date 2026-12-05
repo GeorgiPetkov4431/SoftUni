@@ -811,6 +811,10 @@
               "target": "Package",
               "version": "[8.0.23, )"
             },
+            "Sidio.Sitemap.AspNetCore": {
+              "target": "Package",
+              "version": "[3.1.2, )"
+            },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
               "version": "[9.0.6, )"
