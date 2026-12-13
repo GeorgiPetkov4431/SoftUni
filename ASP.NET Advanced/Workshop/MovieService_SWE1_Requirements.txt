@@ -1,0 +1,126 @@
+MovieService Software Requirements (SWE.1)
+
+Purpose
+-------
+This document derives testable software requirements from the current implementation of `CinemaApp.Services.Core.MovieService`. The requirements describe observable service behavior and are intended to guide later unit-test development. Repository calls and logging are test-observable interactions where stated.
+
+General conventions
+-------------------
+- All service operations are asynchronous and return a completed task with the result described below.
+- Movie entities are obtained through `IMovieRepository`.
+- Request validation uses .NET data-annotation validation through `BasicModelValidator`, including validation of all annotated properties.
+- `MovieServiceResponseStatus` values are `Success`, `NotFound`, `InvalidRequest`, and `GeneralError`.
+- Unless explicitly stated, a successful status has no required error messages.
+
+REQ-MS-001: Retrieve all active movies
+----------------------------------------
+Operation: `GetAllMoviesAsync()` without request data.
+- The service shall query the repository with no tracking.
+- The service shall exclude movies whose `IsDeleted` value is true.
+- The service shall order results by `Title` ascending and then by `Id` ascending.
+- The service shall project each result to `GetAllMoviesResponseModel` and copy `Id`, `Title`, `Genre`, `Director`, `ReleaseDate`, and `ImageUrl`.
+- The service shall return the complete materialized collection, including an empty collection when no active movies exist.
+
+REQ-MS-002: Retrieve filtered and paged movies
+-----------------------------------------------
+Operation: `GetAllMoviesAsync(GetAllMoviesRequestData requestData)`.
+- If request-data validation fails, the service shall return an empty collection and shall not execute the movie retrieval query.
+- A non-null, non-empty, non-whitespace `SearchQuery` shall filter titles using a contains-style match (`%SearchQuery%`).
+- A non-null, non-empty, non-whitespace `GenreQuery` shall filter genres using a contains-style match (`%GenreQuery%`).
+- When `ReleaseYearQuery` has a value, the service shall retain only movies whose release-date year equals that value.
+- All supplied filters shall be combined with logical AND.
+- The service shall exclude movies whose `IsDeleted` value is true.
+- The service shall order the filtered results by `Title` ascending and then by `Id` ascending.
+- The service shall map `Id`, `Title`, `Genre`, `Director`, `ReleaseDate`, and `ImageUrl` to the response model.
+- The service shall skip `SkipEntries` records and take at most `TakeEntries` records after filtering and ordering.
+- If no filters are supplied, the service shall still apply active-record filtering, ordering, mapping, and pagination.
+
+REQ-MS-003: Create a movie
+---------------------------
+Operation: `CreateMovieAsync(CreateMovieRequestData requestData)`.
+- If request-data validation fails, the service shall return `InvalidRequest`.
+- For an invalid request, the response shall contain the validator's error messages and the repository shall not be asked to add or save a movie.
+- For a valid request, the service shall create a movie and copy `Title`, `Genre`, `Director`, `ReleaseDate`, `Duration`, `Description`, and `ImageUrl` from the request.
+- For a valid request, the service shall call repository add followed by repository save.
+- If both repository operations succeed, the service shall return `Success`.
+- If add or save raises `DbUpdateException`, the service shall return `GeneralError` and include the exception message as an error message.
+
+REQ-MS-004: Retrieve basic movie data
+--------------------------------------
+Operation: `GetMovieBasicDataByIdAsync(Guid id)`.
+- The service shall request a movie from the repository by the supplied identifier.
+- If no movie is found, the service shall return null.
+- If a movie is found, the service shall return `MovieBasicDataResponseModel` containing `Id`, `Title`, `Genre`, and `ImageUrl`.
+- The basic response shall not expose director, release date, duration, or description fields.
+
+REQ-MS-005: Retrieve extended movie data
+------------------------------------------
+Operation: `GetMovieExtendedDataByIdAsync(Guid id)`.
+- The service shall request a movie from the repository by the supplied identifier.
+- If no movie is found, the service shall return null.
+- If a movie is found, the service shall return `MovieExtendedDataResponseModel` containing `Id`, `Title`, `Genre`, `Director`, `ReleaseDate`, `Duration`, `Description`, and `ImageUrl`.
+
+REQ-MS-006: Edit a movie
+-------------------------
+Operation: `EditMovieAsync(Guid id, EditMovieRequestData requestData)`.
+- The service shall locate the movie using `requestData.Id` and call the repository lookup once for that identifier.
+- If the movie does not exist and the request is valid, the service shall return `NotFound` and shall not update or save.
+- If request-data validation fails, the service shall return `InvalidRequest` and include the validator's error messages.
+- For an existing movie, the service shall copy `Title`, `Description`, `ImageUrl`, `Director`, `Genre`, `ReleaseDate`, and `Duration` from the request, call repository update, and then save.
+- If the update and save succeed, the service shall return `Success`.
+- If update/save raises `DbUpdateException`, the service shall return `GeneralError` and include the exception message.
+- The implementation attempts the update for an existing movie even when validation has failed; unit tests shall capture this observable behavior.
+- When both not-found and invalid-request conditions apply, `InvalidRequest` shall be the final status because validation is evaluated after the lookup.
+
+REQ-MS-007: Soft-delete a movie
+--------------------------------
+Operation: `SoftDeleteMovieAsync(Guid id)`.
+- If the repository cannot find the movie, the service shall return `NotFound` without saving.
+- If the movie is already marked deleted, the service shall return `Success`, shall not call soft-delete or save, and shall log a warning.
+- If the movie is active, the service shall call repository soft-delete and save, then return `Success` when both succeed.
+- If soft-delete or save raises any `Exception`, the service shall return `GeneralError` and include the exception message.
+
+REQ-MS-008: Hard-delete a movie
+--------------------------------
+Operation: `HardDeleteMovieAsync(Guid id)`.
+- If the repository cannot find the movie, the service shall return `NotFound` without removing or saving.
+- If the movie is marked deleted, the service shall log a warning and shall still perform the hard delete.
+- For a found movie, the service shall call repository remove and save, then return `Success` when both succeed.
+- If remove or save raises any `Exception`, the service shall return `GeneralError` and include the exception message.
+
+REQ-MS-009: Count movies without filters
+-----------------------------------------
+Operation: `GetMovieCountAsync()`.
+- The service shall query the repository with no tracking and return the count of all repository movies.
+- The count operation shall include both active and soft-deleted movies because no `IsDeleted` predicate is applied.
+
+REQ-MS-010: Count movies with filters
+---------------------------------------
+Operation: `GetMovieCountAsync(string? searchQuery, string? genreQuery, int? releaseYearQuery)`.
+- A non-null, non-empty, non-whitespace search query shall apply a contains-style title filter.
+- A non-null, non-empty, non-whitespace genre query shall apply a contains-style genre filter.
+- A supplied release year shall filter by the movie release-date year.
+- Multiple supplied filters shall be combined with logical AND.
+- The service shall return the count after the supplied filters are applied.
+- Soft-deleted movies are included in this count because no `IsDeleted` predicate is applied.
+
+REQ-MS-011: Response and persistence interaction invariants
+--------------------------------------------------------------
+- A repository operation that is not required by the applicable branch shall not be performed (for example, no save when a lookup returns null for delete operations).
+- Repository changes shall be persisted by calling save after add, update, soft-delete, or remove.
+- Unit tests shall verify both returned values/statuses and repository interactions, including calls and calls that must not occur.
+
+Validation boundaries for test data
+------------------------------------
+The request models define these validation boundaries:
+- Movie title: required, 2-100 characters.
+- Genre: required, 3-50 characters.
+- Director: required, 2-100 characters.
+- Description: required, 10-1000 characters.
+- Duration: required and 1-300 minutes.
+- Release date: required by the request model.
+- Image URL: optional, maximum 2048 characters, and must have URL format when supplied.
+- Filter search query: maximum 100 characters.
+- Filter genre query: maximum 50 characters.
+- Filter release year: 1888-2026 when supplied.
+- `EditMovieRequestData.Id` is required.

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CinemaApp.Services.Common")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6378fba1a826be36415255603fa90731155af8d2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad523a1273b075f9e4561d7a4bc7588c4fd48dba")]
 [assembly: System.Reflection.AssemblyProductAttribute("CinemaApp.Services.Common")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CinemaApp.Services.Common")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -7,6 +7,8 @@ namespace CinemaApp.Services.Core.Contracts
     {
         Task<IEnumerable<GetAllMoviesResponseModel>> GetAllMoviesAsync();
 
+        Task<IEnumerable<GetAllMoviesResponseModel>> GetAllMoviesAsync(GetAllMoviesRequestData requestData);
+
         Task<MovieServiceStatusResponseModel> CreateMovieAsync(CreateMovieRequestData requestData);
 
         Task<MovieBasicDataResponseModel?> GetMovieBasicDataByIdAsync(Guid id);
@@ -18,5 +20,9 @@ namespace CinemaApp.Services.Core.Contracts
         Task<MovieServiceStatusResponseModel> SoftDeleteMovieAsync(Guid id);
 
         Task<MovieServiceStatusResponseModel> HardDeleteMovieAsync(Guid id);
+
+        Task<int> GetMovieCountAsync();
+
+        Task<int> GetMovieCountAsync(string? searchQuery, string? genreQuery, int? releaseYearQuery);
     }
 }

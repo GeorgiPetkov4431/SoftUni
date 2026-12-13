@@ -4,6 +4,7 @@ using CinemaApp.Services.Core.Data.Movie.Request;
 using CinemaApp.Services.Core.Data.Movie.Response;
 using CinemaApp.Web.ViewModels.Movie;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using System.Globalization;
 
@@ -17,22 +18,52 @@ namespace CinemaApp.Web.Controllers
     {
         private readonly IMovieService _movieService;
         private readonly IWatchlistService _watchlistService;
+        private readonly UserManager<IdentityUser> _userManager;
 
-        public MovieController(IMovieService movieService, IWatchlistService watchlistService)
+        public MovieController(IMovieService movieService,
+            IWatchlistService watchlistService,
+            UserManager<IdentityUser> userManager)
         {
             this._movieService = movieService;
             this._watchlistService = watchlistService;
+            this._userManager = userManager;
         }
 
         [AllowAnonymous]
         [HttpGet]
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(MovieIndexViewModel inputModel)
         {
-            IEnumerable<GetAllMoviesResponseModel> allMoviesResponseData = await this._movieService
-                .GetAllMoviesAsync();
+            if (!ModelState.IsValid)
+            {
+                return BadRequest();
+            }
 
-            IEnumerable<AllMoviesIndexViewModel> allMoviesViewModel = allMoviesResponseData
-                .Select(m => new AllMoviesIndexViewModel
+            int totalMoviesCount = await this._movieService
+                .GetMovieCountAsync();
+            int totalPagesCount = (int)Math.Ceiling((double)totalMoviesCount / EntitiesPerPage);
+            if (inputModel.PageNumber > totalPagesCount)
+            {
+                return BadRequest();
+            }
+
+            GetAllMoviesRequestData requestData = new GetAllMoviesRequestData
+            {
+                SearchQuery = inputModel.SearchQuery,
+                GenreQuery = inputModel.GenreQuery,
+                ReleaseYearQuery = inputModel.ReleaseYearQuery,
+                SkipEntries = (inputModel.PageNumber - 1) * EntitiesPerPage,
+                TakeEntries = EntitiesPerPage
+            };
+
+            IEnumerable<GetAllMoviesResponseModel> allMoviesResponseData = await this._movieService
+                .GetAllMoviesAsync(requestData);
+
+            bool hasFiltering = !(string.IsNullOrWhiteSpace(inputModel.SearchQuery)
+                && string.IsNullOrWhiteSpace(inputModel.GenreQuery)
+                && !inputModel.ReleaseYearQuery.HasValue);
+
+            IEnumerable<MoviesIndexEntryViewModel> allMoviesViewModel = allMoviesResponseData
+                .Select(m => new MoviesIndexEntryViewModel()
                 {
                     Id = m.Id.ToString(),
                     Title = m.Title,
@@ -43,14 +74,46 @@ namespace CinemaApp.Web.Controllers
                 })
                 .ToArray();
 
+            MovieIndexViewModel indexViewModel = new MovieIndexViewModel()
+            {
+                SearchQuery = inputModel.SearchQuery,
+                GenreQuery = inputModel.GenreQuery,
+                ReleaseYearQuery = inputModel.ReleaseYearQuery,
+                CurrentPage = inputModel.CurrentPage,
+                TotalPages = totalPagesCount,
+                PageNumber = inputModel.PageNumber
+            };
+
+            if (hasFiltering)
+            {
+                totalMoviesCount = await this._movieService
+                    .GetMovieCountAsync(inputModel.SearchQuery, inputModel.GenreQuery, inputModel.ReleaseYearQuery);
+
+                /* Reset pagination */
+                indexViewModel.TotalPages = (int)Math.Ceiling((double)totalMoviesCount / EntitiesPerPage);
+                indexViewModel.CurrentPage = 1;
+                indexViewModel.PageNumber = 1;
+            }
+
             if (IsUserAuthenticated())
             {
-                foreach (AllMoviesIndexViewModel movie in allMoviesViewModel)
+                IdentityUser? user = await this._userManager.FindByIdAsync(GetUserId()!);
+                if (user == null)
+                {
+                    return BadRequest();
+                }
+
+                indexViewModel.IsUserManager = this._userManager
+                    .IsInRoleAsync(user, ManagerRoleName).Result;
+
+                foreach (MoviesIndexEntryViewModel movie in allMoviesViewModel)
                 {
                     movie.IsInUserWatchlist = await this._watchlistService
                         .IsMovieInUserWatchlistAsync(GetUserId()!, Guid.Parse(movie.Id));
                 }
             }
+
+            indexViewModel.Movies = allMoviesViewModel;
 
             return View(allMoviesViewModel);
         }

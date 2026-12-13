@@ -1,8 +1,13 @@
-﻿@using CinemaApp.Web.ViewModels.Movie
-@model IEnumerable<AllMoviesIndexViewModel>
+﻿﻿@using CinemaApp.Web.ViewModels.Movie
+@using static CinemaApp.GCommon.ErrorMessages.Movie
 
-@{
-    ViewData["Title"] = "All Movies";
+@model MovieIndexViewModel
+
+@if (TempData[nameof(AddToWatchListNotSuccessfullMessage)] != null)
+{
+    <div class="alert alert-danger" role="alert">
+        @TempData[nameof(AddToWatchListNotSuccessfullMessage)]
+    </div>
 }
 
 <div class="container mt-4">
@@ -13,62 +18,146 @@
         </a>
     </div>
 
-    <div class="d-flex flex-column gap-2">
-        @foreach (var movie in Model)
-        {
-            <div class="card shadow-lg border-0 rounded-3 d-flex flex-row align-items-center p-2"
-                 style="height: 140px; max-height: 140px;">
-
-                <img src="@movie.ImageUrl" class="rounded"
-                     alt="@movie.Title"
-                     style="width: 100px; height: 130px; object-fit: cover;">
-
-                <div class="card-body ms-3 p-2 text-light" style="flex-grow: 1;">
-                    <h6 class="fw-bold mb-1 text-dark">@movie.Title</h6>
-                    <p class="text-muted mb-0" style="font-size: 0.85rem;">
-                        <strong>Genre:</strong> @movie.Genre |
-                        <strong>Director:</strong> @movie.Director
-                    </p>
-                    <p class="text-muted mb-1" style="font-size: 0.85rem;">
-                        <strong>Released:</strong> @movie.ReleaseDate
-                    </p>
-                </div>
-
-                <div class="me-3 d-flex gap-2">
-                    <a asp-area="" asp-controller="Movie" asp-action="Details"
-                       asp-route-id="@movie.Id"
-                       class="btn btn-primary btn-sm rounded-pill px-4 fw-bold">
-                        <i class="bi bi-eye"></i> View Details
-                    </a>
-
-                    @if (User?.Identity?.IsAuthenticated ?? false)
-                    {
-                        @if (movie.IsInUserWatchlist)
-                        {
-                            <form asp-controller="Watchlist" asp-action="Remove" asp-route-returnUrl="@Url.Action("Index", "Movie")" method="post" class="d-inline">
-                                <input type="hidden" name="movieId" value="@movie.Id" />
-                                <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3">
-                                    <i class="fas fa-trash"></i> Remove
-                                </button>
-                            </form>
-                        }
-                        else
-                        {
-                            <form asp-controller="Watchlist" asp-action="Add" method="post" class="d-inline">
-                                <input type="hidden" name="movieId" value="@movie.Id" />
-                                <button class="btn btn-outline-warning btn-sm rounded-pill px-3 add-to-watchlist-btn"
-                                        data-movie-id="@movie.Id">
-                                    <i class="fas fa-bookmark"></i> Add to Watchlist
-                                </button>
-                            </form>
-                        }
-                    }
-                </div>
+    <!-- Search Form -->
+    <form asp-area="" asp-controller="Movie" asp-action="Index" method="get" class="mb-4">
+        <div class="row">
+            <div class="col">
+                <input type="text"
+                       name="searchQuery"
+                       class="form-control"
+                       placeholder="Search by title..."
+                       value="@Model.SearchQuery" />
             </div>
-        }
-    </div>
+            <div class="col">
+                <input type="text"
+                       name="genreQuery"
+                       class="form-control"
+                       placeholder="Filter by genre..."
+                       value="@Model.GenreQuery" />
+            </div>
+            <div class="col">
+                <input type="number"
+                       name="releaseYearQuery"
+                       class="form-control"
+                       placeholder="Filter by year..."
+                       value="@Model.ReleaseYearQuery" />
+            </div>
+            <div class="col">
+                <button type="submit" class="btn btn-primary">Filter</button>
+            </div>
+        </div>
+    </form>
+
+    @if (!Model.Movies.Any())
+    {
+        <h2 class="text-light fw-bold">We have no movies matching your search :(</h2>
+    }
+    else
+    {
+        <div class="d-flex flex-column gap-2">
+            @foreach (MoviesIndexEntryViewModel movie in Model.Movies)
+            {
+                <div class="card shadow-lg border-0 rounded-3 d-flex flex-row align-items-center p-2"
+                     style="height: 140px; max-height: 140px;">
+
+                    <img src="@movie.ImageUrl" class="rounded"
+                         alt="@movie.Title"
+                         style="width: 100px; height: 130px; object-fit: cover;">
+
+                    <div class="card-body ms-3 p-2 text-light" style="flex-grow: 1;">
+                        <h6 class="fw-bold mb-1 text-dark">@movie.Title</h6>
+                        <p class="text-muted mb-0" style="font-size: 0.85rem;">
+                            <strong>Genre:</strong> @movie.Genre |
+                            <strong>Director:</strong> @movie.Director
+                        </p>
+                        <p class="text-muted mb-1" style="font-size: 0.85rem;">
+                            <strong>Released:</strong> @movie.ReleaseDate
+                        </p>
+                    </div>
+
+                    <div class="me-3 d-flex gap-2">
+                        <a asp-area="" asp-controller="Movie" asp-action="Details"
+                           asp-route-id="@movie.Id"
+                           class="btn btn-primary btn-sm rounded-pill px-4 fw-bold">
+                            <i class="bi bi-eye"></i> View Details
+                        </a>
+
+                        @if (User?.Identity?.IsAuthenticated ?? false)
+                        {
+                            @if (movie.IsInUserWatchlist)
+                            {
+                                <form asp-controller="Watchlist" asp-action="Remove" asp-route-returnUrl="@Url.Action("Index", "Movie")" method="post" class="d-inline">
+                                    <input type="hidden" name="Id" value="@movie.Id" />
+                                    <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3">
+                                        <i class="bi bi-trash"></i> Remove from Watchlist
+                                    </button>
+                                </form>
+                            }
+                            else
+                            {
+                                <form asp-controller="Watchlist" asp-action="Add" method="post" class="d-inline">
+                                    <input type="hidden" name="Id" value="@movie.Id" />
+                                    <button class="btn btn-outline-warning btn-sm rounded-pill px-3 add-to-watchlist-btn"
+                                            data-movie-id="@movie.Id">
+                                        <i class="bi bi-bookmark-heart"></i> Add to Watchlist
+                                    </button>
+                                </form>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
 </div>
 
-<link rel="stylesheet" href="~/css/user.css">
+@if (User?.Identity?.IsAuthenticated ?? false)
+{
+    @if (Model.IsUserManager)
+    {
+        <a asp-action="Create" class="btn btn-primary">Add New Movie</a>
+    }
+}
 
+<nav aria-label="Page navigation" class="mt-4">
+    <ul class="pagination">
+        @if (Model.PageNumber > 1)
+        {
+            <li class="page-item">
+                <a class="page-link" asp-action="Index"
+                   asp-route-pageNumber="@( Model.PageNumber - 1 )"
+                   asp-route-searchQuery="@Model.SearchQuery"
+                   asp-route-genreQuery="@Model.GenreQuery"
+                   asp-route-releaseYearQuery="@Model.ReleaseYearQuery">
+                    Previous
+                </a>
+            </li>
+        }
 
+        @for (int i = 1; i <= Model.TotalPages; i++)
+        {
+            <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                <a class="page-link" asp-action="Index"
+                   asp-route-pageNumber="@i"
+                   asp-route-searchQuery="@Model.SearchQuery"
+                   asp-route-genreQuery="@Model.GenreQuery"
+                   asp-route-releaseYearQuery="@Model.ReleaseYearQuery">
+                    @i
+                </a>
+            </li>
+        }
+
+        @if (Model.CurrentPage < Model.TotalPages)
+        {
+            <li class="page-item">
+                <a class="page-link" asp-action="Index"
+                   asp-route-pageNumber="@(Model.PageNumber + 1)"
+                   asp-route-searchQuery="@Model.SearchQuery"
+                   asp-route-genreQuery="@Model.GenreQuery"
+                   asp-route-releaseYearQuery="@Model.ReleaseYearQuery">
+                    Next
+                </a>
+            </li>
+        }
+    </ul>
+</nav>

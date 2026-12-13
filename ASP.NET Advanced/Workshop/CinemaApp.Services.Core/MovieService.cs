@@ -47,6 +47,55 @@ namespace CinemaApp.Services.Core
             return moviesResponseData;
         }
 
+        public async Task<IEnumerable<GetAllMoviesResponseModel>> GetAllMoviesAsync(GetAllMoviesRequestData requestData)
+        {
+            if (!this._modelValidator.IsValid(requestData))
+            {
+                return new List<GetAllMoviesResponseModel>();
+            }
+
+            IQueryable<Movie> getAllMoviesQuery = this._movieRepository
+                .AllAsNoTracking();
+
+            if (!string.IsNullOrWhiteSpace(requestData.SearchQuery))
+            {
+                /* TODO: Use Full-Text/Free-Text search when installation succeeds */
+                getAllMoviesQuery = getAllMoviesQuery
+                    .Where(m => EF.Functions.Like(m.Title, $"%{requestData.SearchQuery}%"));
+            }
+
+            if (!string.IsNullOrWhiteSpace(requestData.GenreQuery))
+            {
+                getAllMoviesQuery = getAllMoviesQuery
+                    .Where(m => EF.Functions.Like(m.Genre, $"%{requestData.GenreQuery}%"));
+            }
+
+            if (requestData.ReleaseYearQuery.HasValue)
+            {
+                getAllMoviesQuery = getAllMoviesQuery
+                    .Where(m => m.ReleaseDate.Year == requestData.ReleaseYearQuery.Value);
+            }
+
+            IEnumerable<GetAllMoviesResponseModel> moviesResponseData = await getAllMoviesQuery
+                .OrderBy(m => m.Title)
+                .ThenBy(m => m.Id)
+                .Where(m => m.IsDeleted == false)
+                .Select(m => new GetAllMoviesResponseModel()
+                {
+                    Id = m.Id,
+                    Title = m.Title,
+                    Genre = m.Genre,
+                    Director = m.Director,
+                    ReleaseDate = m.ReleaseDate,
+                    ImageUrl = m.ImageUrl
+                })
+                .Skip(requestData.SkipEntries)
+                .Take(requestData.TakeEntries)
+                .ToArrayAsync();
+
+            return moviesResponseData;
+        }
+
         public async Task<MovieServiceStatusResponseModel> CreateMovieAsync(CreateMovieRequestData requestData)
         {
             MovieServiceStatusResponseModel response = new MovieServiceStatusResponseModel();
@@ -262,6 +311,43 @@ namespace CinemaApp.Services.Core
             }
 
             return response;
+        }
+
+        public async Task<int> GetMovieCountAsync()
+        {
+            int movieCount = await this._movieRepository
+                .AllAsNoTracking()
+                .CountAsync();
+
+            return movieCount;
+        }
+
+        public async Task<int> GetMovieCountAsync(string? searchQuery, string? genreQuery, int? releaseYearQuery)
+        {
+            IQueryable<Movie> dbMoviesQuery = this._movieRepository
+                .AllAsNoTracking();
+
+            if (!string.IsNullOrWhiteSpace(searchQuery))
+            {
+                dbMoviesQuery = dbMoviesQuery
+                    .Where(m => EF.Functions.Like(m.Title, $"%{searchQuery}%"));
+            }
+
+            if (!string.IsNullOrWhiteSpace(genreQuery))
+            {
+                dbMoviesQuery = dbMoviesQuery
+                    .Where(m => EF.Functions.Like(m.Genre, $"%{genreQuery}%"));
+            }
+
+            if (releaseYearQuery.HasValue)
+            {
+                dbMoviesQuery = dbMoviesQuery
+                    .Where(m => m.ReleaseDate.Year == releaseYearQuery.Value);
+            }
+
+            int movieCount = await dbMoviesQuery.CountAsync();
+
+            return movieCount;
         }
     }
 }
